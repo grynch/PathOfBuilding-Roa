@@ -171,7 +171,14 @@ impl<'a> View<'a> {
                 output("Mana").unwrap_or(0.0)
             }
             "ManaUnreserved" => output(stat).unwrap_or(0.0).max(0.0),
-            _ => output(stat).unwrap_or(0.0),
+            _ => output(stat).unwrap_or_else(|| {
+                // Lua works out block between resistances and armour. Other
+                // absent stats are zero in Lua too.
+                if stat.contains("BlockChance") {
+                    self.unsupported(format!("stat {stat}"));
+                }
+                0.0
+            }),
         }
     }
 

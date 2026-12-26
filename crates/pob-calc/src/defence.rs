@@ -167,8 +167,9 @@ fn total_resist(env: &Env, prefix: &str, elem: &str, elemental: bool) -> (f64, f
 /// The armour part of `calcs.defence`. Run [`resistances`] first, because
 /// armour can scale with fire resistance.
 ///
-/// Lua works out block chance between the two. Armour that scales with block
-/// chance is therefore too low until block is ported.
+/// Lua works out block chance between the two. Until that is ported, armour
+/// that scales with block chance is too low and is reported in
+/// [`Env::unsupported`].
 pub fn armour(env: &mut Env) {
     for (flag, stat) in [
         ("ArmourIncreasedByUncappedFireRes", "FireResistTotal"),

@@ -7,9 +7,10 @@ use std::fs;
 use std::path::Path;
 
 use pob_calc::{Actor, ArmourData, Cfg, Env, armour, attributes, life_mana, resistances};
-use pob_mods::Mod;
 use pob_mods::ModType::{Base, Inc};
 use pob_mods::lua::{self, Key, LuaValue, Table};
+use pob_mods::tag::PerStat;
+use pob_mods::{Mod, Value};
 
 fn table(value: LuaValue) -> Table {
     match value {
@@ -237,4 +238,24 @@ fn modifier_totals() {
     }
     assert!(wrong.is_empty(), "{}", wrong.join("\n"));
     assert!(compared > 10_000, "only {compared} totals compared");
+}
+
+/// From the line "+4 to Armour and Evasion Rating per 1% Chance to Block Attack Damage".
+#[test]
+fn armour_from_block_is_reported() {
+    let mut m = Mod::new("ArmourAndEvasion", Base, Value::Number(4.0));
+    m.tags.push(
+        PerStat {
+            stat: Some("BlockChance".to_owned()),
+            div: Some(1.0),
+            ..PerStat::default()
+        }
+        .into(),
+    );
+    let mut env = Env::default();
+    env.player.mods.add(m);
+    resistances(&mut env);
+    assert!(env.unsupported.borrow().is_empty());
+    armour(&mut env);
+    assert!(env.unsupported.borrow().contains("stat BlockChance"));
 }
