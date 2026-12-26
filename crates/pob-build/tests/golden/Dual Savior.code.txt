@@ -1,0 +1,41 @@
+level: 1
+bandit: None
+pantheon: None | None
+mainSocketGroup: 3
+activeSkillSet: 1
+skillSet: 1 | nil
+  group: Weapon 1 |  | true | false | 1 | 1
+    gem: Double Strike | Metadata/Items/Gems/SkillGemDoubleStrike | DoubleStrike | 20 | 12 | true | true | false | 1 | nil | nil
+    gem: Cyclone | Metadata/Items/Gems/SkillGemCyclone | Cyclone | 20 | 0 | false | true | false | 1 | 1 | SkitterbotCold
+  group: nil |  | false | false | 1 | 1
+    gem: Dual Strike | Metadata/Items/Gems/SkillGemDualStrike | DualStrike | 20 | 0 | true | true | false | 1 | nil | nil
+item: 1 | UNIQUE | The Saviour | Legion Sword
+  properties: nil | nil | 20 | R-R-R | nil | false
+  implicit: 40% increased Global Accuracy Rating | nil
+  explicit: Triggers Level 20 Reflection when Equipped | nil
+  explicit: (40-50)% increased Physical Damage | 0.5
+  explicit: Adds (16-22) to (40-45) Physical Damage | 0.5
+  explicit: (8-12)% increased Attack Speed | 0.5
+  explicit: (8-12)% increased Critical Strike Chance | 0.5
+item: 2 | UNIQUE | Actum | Butcher Axe
+  properties: nil | nil | 20 |  | nil | false
+  explicit: Has no Sockets | nil
+  explicit: (200-250)% increased Physical Damage | 0.5
+  explicit: You have no Intelligence | nil
+  explicit: Critical Strike Chance is (20-30)% for Hits with this Weapon | 0.5
+item: 3 | UNIQUE | The Saviour | Legion Sword
+  properties: nil | nil | 20 | R-R-R | nil | false
+  implicit: 40% increased Global Accuracy Rating | nil
+  explicit: Triggers Level 20 Reflection when Equipped | nil
+  explicit: (40-50)% increased Physical Damage | 1
+  explicit: Adds (16-22) to (40-45) Physical Damage | 0.5
+  explicit: (8-12)% increased Attack Speed | 0.5
+  explicit: (8-12)% increased Critical Strike Chance | 0.5
+activeItemSet: 1
+itemSet: 1 | Default | false
+  slot: Weapon 1 | 1 | false
+  slot: Weapon 2 | 3 | false
+activeSpec: 1
+spec: nil | 3_13 | 1 | 2 | 0
+  nodes: 29294,30335,31628,32480,33988,40535,47175,58449
+  dropped: 

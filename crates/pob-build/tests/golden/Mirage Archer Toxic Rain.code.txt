@@ -1,0 +1,263 @@
+level: 100
+bandit: None
+pantheon: None | None
+mainSocketGroup: 1
+activeSkillSet: 1
+skillSet: 1 | nil
+  group: Weapon 1 |  | true | false | 1 | 1
+    gem: Toxic Rain | Metadata/Items/Gems/SkillGemToxicRain | ToxicRain | 21 | 0 | true | true | false | 1 | nil | nil
+    gem: Mirage Archer | Metadata/Items/Gems/SupportGemMirageArcher | SupportMirageArcher | 20 | 0 | true | true | false | 1 | nil | nil
+    gem: Empower | Metadata/Items/Gems/SupportGemAdditionalLevel | SupportEmpower | 4 | 0 | true | true | false | 1 | nil | nil
+    gem: Awakened Vicious Projectiles | Metadata/Items/Gems/SupportGemViciousProjectilesPlus | SupportAwakenedViciousProjectiles | 5 | 20 | true | true | false | 1 | nil | nil
+    gem: Awakened Void Manipulation | Metadata/Items/Gems/SupportGemVoidManipulationPlus | SupportAwakenedVoidManipulation | 5 | 20 | true | true | false | 1 | nil | nil
+    gem: Damage on Full Life | Metadata/Items/Gems/SupportGemMeleeDamageOnFullLife | SupportDamageOnFullLife | 21 | 20 | true | true | false | 1 | nil | nil
+  group: Body Armour |  | true | false | 1 | 1
+    gem: Ballista Totem | Metadata/Items/Gems/SupportGemRangedAttackTotem | SupportBallistaTotem | 20 | 0 | true | true | false | 1 | 1 | Clone
+    gem: Toxic Rain | Metadata/Items/Gems/SkillGemToxicRain | ToxicRain | 21 | 0 | true | true | false | 1 | nil | nil
+    gem: Withering Touch | Metadata/Items/Gems/SupportGemChaosAttacks | SupportWitheringTouch | 21 | 0 | true | true | false | 1 | nil | nil
+    gem: Multiple Totems | Metadata/Items/Gems/SupportGemMultiTotem | SupportMultipleTotems | 20 | 0 | true | true | false | 1 | nil | nil
+    gem: Faster Attacks | Metadata/Items/Gems/SupportGemFasterAttack | SupportFasterAttacks | 20 | 0 | true | true | false | 1 | 1 | nil
+    gem: Culling Strike | Metadata/Items/Gems/SupportGemCullingStrike | SupportCullingStrike | 20 | 0 | true | true | false | 1 | 1 | nil
+  group: Boots |  | true | false | 1 | 1
+    gem: Phase Run | Metadata/Items/Gems/SkillGemNewPhaseRun | PhaseRun | 20 | 0 | true | true | false | 1 | nil | nil
+    gem: Cast when Damage Taken | Metadata/Items/Gems/SupportGemCastOnDamageTaken | SupportCastWhenDamageTaken | 1 | 0 | true | true | false | 1 | nil | nil
+    gem: Increased Duration | nil | nil | 20 | 0 | true | true | false | 1 | nil | nil
+    gem: Immortal Call | Metadata/Items/Gems/SkillGemImmortalCall | ImmortalCall | 3 | 0 | true | true | false | 1 | nil | nil
+  group: Gloves |  | true | false | 1 | 1
+    gem: Vaal Grace | Metadata/Items/Gems/SkillGemVaalGrace | VaalGrace | 20 | 0 | true | true | false | 1 | nil | nil
+    gem: Malevolence | Metadata/Items/Gems/SkillGemDamageOverTimeAura | Malevolence | 21 | 0 | true | true | false | 1 | nil | nil
+    gem: Clarity | Metadata/Items/Gems/SkillGemClarity | Clarity | 16 | 0 | true | true | false | 1 | nil | nil
+    gem: Summon Lightning Golem | Metadata/Items/Gems/SkillGemSummonLightningGolem | SummonLightningGolem | 20 | 0 | true | true | false | 1 | nil | SummonedLightningGolem
+  group: Helmet |  | true | false | 1 | 1
+    gem: Dash | Metadata/Items/Gems/SkillGemDash | Dash | 20 | 0 | true | true | false | 1 | nil | nil
+    gem: Second Wind | Metadata/Items/Gems/SupportGemSecondWind | SupportSecondWind | 20 | 0 | true | true | false | 1 | nil | nil
+  group: Ring 1 |  | true | false | 1 | 1
+    gem: Temporal Chains | Metadata/Items/Gems/SkillGemTemporalChains | TemporalChains | 20 | 0 | true | true | false | 1 | nil | nil
+  group: Weapon 1 | Mirage Archer | true | false | 1 | 1
+    gem: Toxic Rain | Metadata/Items/Gems/SkillGemToxicRain | ToxicRain | 21 | 0 | true | true | false | 1 | nil | nil
+    gem: Mirage Archer | Metadata/Items/Gems/SupportGemMirageArcher | SupportMirageArcher | 20 | 0 | true | true | false | 1 | nil | nil
+    gem: Empower | Metadata/Items/Gems/SupportGemAdditionalLevel | SupportEmpower | 4 | 0 | true | true | false | 1 | nil | nil
+    gem: Awakened Vicious Projectiles | Metadata/Items/Gems/SupportGemViciousProjectilesPlus | SupportAwakenedViciousProjectiles | 5 | 20 | true | true | false | 1 | nil | nil
+    gem: Awakened Void Manipulation | Metadata/Items/Gems/SupportGemVoidManipulationPlus | SupportAwakenedVoidManipulation | 5 | 20 | true | true | false | 1 | nil | nil
+    gem: Damage on Full Life | Metadata/Items/Gems/SupportGemMeleeDamageOnFullLife | SupportDamageOnFullLife | 21 | 20 | true | true | false | 1 | nil | nil
+item: 17 | UNIQUE | Witchfire Brew | Stibnite Flask
+  properties: 5686991f93a2a58594a876df7586ebe70272c3d755fbac7cf825f7ddc9b022d1 | 78 | 0 |  | nil | false
+  implicit: Creates a Smoke Cloud on Use | nil
+  explicit: 50% increased Charges used | nil
+  explicit: 39% increased Damage Over Time during Flask Effect | nil
+  explicit: Grants Level 21 Despair Curse Aura during Flask Effect | nil
+item: 24 | NORMAL | nil | Unset Ring
+  properties: nil | nil | nil | G | nil | false
+  implicit: Has 1 Socket | nil
+  explicit: Curse Enemies with Socketed Hex Curse Gem on Hit | nil
+  explicit: +107% to Chaos Damage over Time Multiplier | nil
+  explicit: 40% increased Skill Effect Duration | nil
+item: 22 | RARE | New Item | Thicket Bow
+  properties: nil | nil | 20 | G-G-G-G-G-G | nil | true
+  implicit: (3-5)% increased Attack Speed | 1
+  implicit: Socketed Gems are Supported by Level 10 Onslaught | nil
+  explicit: +1 to Level of Socketed Gems | nil
+  explicit: +2 to Level of Socketed Bow Gems | nil
+  explicit: +35% to Damage over Time Multiplier | nil
+  explicit: 12% increased Attack Speed | nil
+  explicit: +1 to Maximum Frenzy Charges | nil
+  explicit: 10% chance to gain a Frenzy Charge on Kill | nil
+  explicit: 6% chance to deal Double Damage | nil
+item: 23 | RARE | New Item | Sharktooth Arrow Quiver
+  properties: nil | nil | 0 |  | nil | false
+  implicit: +(3-4) Life gained for each Enemy hit by your Attacks | 1
+  explicit: +18% to Damage over Time Multiplier | nil
+  explicit: 13% increased Attack Speed | nil
+  explicit: +99 to maximum Life | nil
+  explicit: 15% increased Area of Effect | nil
+  explicit: 5% additional Physical Damage Reduction | nil
+  explicit: 5% chance to gain a Frenzy Charge when you Hit a Rare or Unique Enemy | nil
+item: 25 | RARE | New Item | Large Cluster Jewel
+  properties: nil | nil | 0 |  | nil | false
+  enchant: Adds 8 Passive Skills | nil
+  enchant: 2 Added Passive Skills are Jewel Sockets | nil
+  enchant: Added Small Passive Skills grant: 12% increased Chaos Damage | nil
+  explicit: 1 Added Passive Skill is Misery Everlasting | nil
+  explicit: 1 Added Passive Skill is Unholy Grace | nil
+  explicit: 1 Added Passive Skill is Wicked Pall | nil
+item: 26 | RARE | New Item | Medium Cluster Jewel
+  properties: nil | nil | 0 |  | nil | false
+  enchant: Adds 4 Passive Skills | nil
+  enchant: 1 Added Passive Skill is a Jewel Socket | nil
+  enchant: Added Small Passive Skills grant: +4% to Damage over Time Multiplier | nil
+  explicit: 1 Added Passive Skill is Brush with Death | nil
+  explicit: 1 Added Passive Skill is Exposure Therapy | nil
+item: 27 | RARE | New Item | Large Cluster Jewel
+  properties: nil | nil | 0 |  | nil | false
+  enchant: Adds 8 Passive Skills | nil
+  enchant: 2 Added Passive Skills are Jewel Sockets | nil
+  enchant: Added Small Passive Skills grant: 12% increased Chaos Damage | nil
+  explicit: 1 Added Passive Skill is Misery Everlasting | nil
+  explicit: 1 Added Passive Skill is Unspeakable Gifts | nil
+  explicit: 1 Added Passive Skill is Wicked Pall | nil
+item: 28 | RARE | New Item | Small Cluster Jewel
+  properties: nil | nil | 0 |  | nil | false
+  enchant: Adds 2 Passive Skills | nil
+  enchant: Added Small Passive Skills grant: 4% increased maximum Life | nil
+  explicit: 1 Added Passive Skill is Brush with Death | nil
+item: 29 | UNIQUE | Ondar's Clasp | Wrapped Mitts
+  properties: nil | nil | 20 | G-G-G-G | 2 | true
+  implicit: (8-10)% increased Attack Speed | 1
+  explicit: 20% increased Attack Speed when on Full Life | nil
+  explicit: 30% increased Attack Speed when on Full Life | nil
+  explicit: Adds 1 to 13 Lightning Damage to Attacks | nil
+  explicit: +(50-80) to Accuracy Rating | 0.5
+  explicit: (10-15)% increased Movement Speed when on Low Life | 0.5
+  explicit: 20% increased Movement Speed when on Low Life | nil
+item: 30 | RARE | New Item | Amethyst Ring
+  properties: nil | nil | 0 |  | nil | false
+  implicit: +(9-13)% to Chaos Resistance | 1
+  explicit: Trigger Level 12 Poacher's Mark when you Hit a Rare or Unique Enemy | nil
+  explicit: 7% increased Attack Speed | nil
+  explicit: +79 to maximum Life | nil
+  explicit: +16% to all Elemental Resistances | nil
+  explicit: 0.2% of Physical Damage Leeched as Life | nil
+  explicit: 0.2% of Chaos Damage Leeched as Life | nil
+item: 19 | UNIQUE | Windscream | Reinforced Greaves
+  properties: nil | nil | 20 | R-R-R-R | 2 | true
+  enchant: 16% increased Attack and Cast Speed if you've Killed Recently | nil
+  implicit: (6-10)% chance to Dodge Spell Hits while moving | 1
+  explicit: (50-80)% increased Armour | 1
+  explicit: +(10-15)% to all Elemental Resistances | 1
+  explicit: 10% increased Movement Speed | nil
+  explicit: 15% increased Movement Speed | nil
+  explicit: 10% increased Elemental Damage | nil
+  explicit: (10-20)% increased Elemental Damage | 1
+  explicit: Enemies can have 1 additional Curse | nil
+item: 31 | UNIQUE | Ungil's Harmony | Turquoise Amulet
+  properties: nil | nil | nil |  | 2 | true
+  implicit: (8-10)% increased Attack Speed | 1
+  explicit: 100% increased Global Critical Strike Chance | nil
+  explicit: (250-350)% increased Global Critical Strike Chance | 1
+  explicit: +(30-50) to maximum Life | 1
+  explicit: +(30-50) to maximum Mana | 1
+  explicit: 40% increased Stun and Block Recovery | nil
+  explicit: Your Critical Strikes do not deal extra Damage | nil
+item: 32 | MAGIC | nil | Sulphur Flask
+  properties: nil | nil | 20 |  | nil | false
+  implicit: Creates Consecrated Ground on Use | nil
+  explicit: 12% increased Attack Speed during Flask effect | nil
+  explicit: 25% increased effect | nil
+  explicit: 33% reduced Duration | nil
+item: 33 | RARE | New Item | Lion Pelt
+  properties: nil | nil | 20 | G-G-G-G | nil | true
+  enchant: Toxic Rain deals 40% increased Damage | nil
+  implicit: (4-6)% increased maximum Life | 1
+  implicit: Regenerate (1.6-2)% of Life per second | 1
+  explicit: +95 to Evasion Rating | nil
+  explicit: 100% increased Evasion Rating | nil
+  explicit: +132 to maximum Life | nil
+  explicit: +48% to Cold Resistance | nil
+  explicit: +48% to Lightning Resistance | nil
+  explicit: -9% to Chaos Resistance | nil
+  explicit: Nearby Enemies have -9% to Chaos Resistance | nil
+item: 34 | RARE | New Item | Zodiac Leather
+  properties: nil | nil | 20 | G-G-G-G-G-G | nil | true
+  implicit: +1% to all maximum Resistances | nil
+  implicit: (40-50)% increased Damage | 1
+  explicit: +120 to Evasion Rating | nil
+  explicit: 110% increased Evasion Rating | nil
+  explicit: +167 to maximum Life | nil
+  explicit: +48% to Fire Resistance | nil
+  explicit: +48% to Cold Resistance | nil
+  explicit: +48% to Lightning Resistance | nil
+item: 35 | RARE | New Item | Micro-Distillery Belt
+  properties: nil | nil | 0 |  | nil | false
+  implicit: Flasks applied to you have 20% increased Effect | nil
+  implicit: Can't use Flask in Fifth Slot | nil
+  explicit: +60 to Strength | nil
+  explicit: 30% increased Chaos Damage | nil
+  explicit: +540 to Armour | nil
+  explicit: +99 to maximum Life | nil
+  explicit: +48% to Fire Resistance | nil
+  explicit: +35% to Chaos Resistance | nil
+item: 1 | RARE | New Item | Lapis Amulet
+  properties: nil | nil | 0 |  | nil | true
+  enchant: Allocates Corruption | nil
+  implicit: (8-10)% increased Attack Speed | 1
+  implicit: Malevolence has (15-20)% increased Aura Effect | 1
+  explicit: +16% to Chaos Damage over Time Multiplier | nil
+  explicit: 30% increased Chaos Damage | nil
+  explicit: 13% increased Attack Speed | nil
+  explicit: +480 to Accuracy Rating | nil
+  explicit: +89 to maximum Life | nil
+  explicit: 15% increased Area of Effect | nil
+item: 2 | MAGIC | nil | Quartz Flask
+  properties: nil | nil | 20 |  | nil | false
+  explicit: Immunity to Shock during Flask effect | nil
+  explicit: Removes Shock on use | nil
+  explicit: 25% increased effect | nil
+  explicit: 33% reduced Duration | nil
+item: 3 | UNIQUE | The Writhing Jar | Hallowed Hybrid Flask
+  properties: nil | nil | 20 |  | nil | false
+  explicit: (75-65)% reduced Amount Recovered | 0.5
+  explicit: Instant Recovery | nil
+  explicit: 2 Enemy Writhing Worms escape the Flask when used | nil
+  explicit: (20-10)% reduced Charges used | 0.5
+item: 4 | RARE | New Item | Medium Cluster Jewel
+  properties: nil | nil | 0 |  | nil | false
+  enchant: Adds 6 Passive Skills | nil
+  enchant: 1 Added Passive Skill is a Jewel Socket | nil
+  enchant: Added Small Passive Skills grant: +4% to Chaos Damage over Time Multiplier | nil
+  explicit: 1 Added Passive Skill is Brush with Death | nil
+  explicit: 1 Added Passive Skill is Exposure Therapy | nil
+item: 5 | RARE | New Item | Medium Cluster Jewel
+  properties: nil | nil | 0 |  | nil | false
+  enchant: Adds 5 Passive Skills | nil
+  enchant: 1 Added Passive Skill is a Jewel Socket | nil
+  enchant: Added Small Passive Skills grant: +4% to Chaos Damage over Time Multiplier | nil
+  explicit: 1 Added Passive Skill is Brush with Death | nil
+  explicit: 1 Added Passive Skill is Exposure Therapy | nil
+item: 6 | RARE | New Item | Cobalt Jewel
+  properties: nil | nil | 0 |  | nil | false
+  explicit: 12% increased Damage over Time | nil
+  explicit: +4% to Chaos Damage over Time Multiplier | nil
+  explicit: 13% increased Chaos Damage | nil
+  explicit: 7% increased maximum Life | nil
+activeItemSet: 1
+itemSet: 1 | Default | false
+  slot: Amulet | 1 | false
+  slot: Belt | 35 | false
+  slot: Body Armour | 34 | false
+  slot: Boots | 19 | false
+  slot: Flask 1 | 17 | true
+  slot: Flask 2 | 32 | true
+  slot: Flask 3 | 2 | true
+  slot: Flask 4 | 3 | false
+  slot: Gloves | 29 | false
+  slot: Helmet | 33 | false
+  slot: Ring 1 | 24 | false
+  slot: Ring 2 | 30 | false
+  slot: Weapon 1 | 22 | false
+  slot: Weapon 2 | 23 | false
+activeSpec: 3
+spec: nil | 3_6 | 6 | 2 | 0
+  nodes: 44683,55236
+  dropped: 
+spec: nil | 3_12 | 2 | 2 | 0
+  nodes: 885,1006,1203,1461,2151,2292,4011,4397,5237,5560,5823,6204,6538,7388,7614,8001,8012,8566,8938,9355,9469,9877,10490,10763,10829,11420,12412,12794,12948,13009,13191,13714,14804,15365,15711,16167,16775,17735,17821,19144,19287,19711,19730,20010,20807,20812,21075,21330,21835,22266,22893,23471,24050,24324,24472,24496,25058,27203,27929,28330,28574,28658,28754,30455,30471,30679,31875,32053,32091,32514,32555,33479,34579,35283,35894,36287,37690,38149,38450,38662,38772,38805,38900,38995,39648,39861,40100,40291,40366,40927,41119,41472,42720,42760,44103,45035,46289,46578,46910,47251,48362,48423,49254,49379,49459,49978,50041,50459,51212,51291,51786,53042,54307,55485,55750,56856,59220,59370,59606,60398,61308,61875,63795,63976,65034
+  dropped: 
+spec: nil | 3_13 | 2 | 2 | 0
+  nodes: 94,238,930,1006,1461,1729,2094,2185,2872,3309,3656,4502,4573,4973,5129,5408,5443,5823,6250,6542,6797,6910,7112,7614,8001,8012,9206,9535,9786,9864,10829,11497,12412,13170,13191,13714,13885,14674,15073,16167,16775,19144,19858,19939,20807,21033,21984,22266,22535,22618,22852,22893,23169,23334,23912,24050,24472,24848,28012,28330,29089,30338,32710,32763,33479,33753,34483,36221,36287,36687,38149,38995,39665,39821,39938,41866,42583,46289,46344,46408,46578,46896,46910,49605,50459,51212,51881,53042,53086,54142,54307,54868,55485,56856,59252,59606,59837,60440,60803,60942,61306,62021,63139,63976,64583,65034,65167,65824,65826,65829,65830,65834,65888,65890,65894,65895,65898
+  dropped: 
+  jewel: 3109 | 28
+  jewel: 6910 | 26
+  jewel: 9797 | 6
+  jewel: 13170 | 26
+  jewel: 18436 | 6
+  jewel: 21984 | 27
+  jewel: 22748 | 6
+  jewel: 22994 | 26
+  jewel: 32763 | 25
+  jewel: 33753 | 26
+  jewel: 34483 | 6
+  jewel: 46393 | 26
+  jewel: 46882 | 27
+  jewel: 59585 | 6
+  jewel: 61305 | 28
+  jewel: 64583 | 26

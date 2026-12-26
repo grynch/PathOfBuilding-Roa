@@ -1,0 +1,297 @@
+level: 93
+bandit: None
+pantheon: None | None
+mainSocketGroup: 3
+activeSkillSet: 1
+skillSet: 1 | nil
+  group: Gloves |  | true | false | 1 | 1
+    gem: Precision | Metadata/Items/Gems/SkillGemPrecision | Precision | 21 | 0 | true | true | false | 1 | nil | nil
+    gem: Dread Banner | Metadata/Items/Gems/SkillGemDreadBanner | DreadBanner | 20 | 20 | true | true | false | 1 | nil | nil
+    gem: Pride | Metadata/Items/Gems/SkillGemPride | Pride | 20 | 0 | true | true | false | 1 | nil | nil
+    gem: Enlighten | Metadata/Items/Gems/SupportGemAdditionalXP | SupportEnlighten | 4 | 0 | true | true | false | 1 | nil | nil
+  group: Weapon 1 |  | true | false | 1 | 1
+    gem: Dash | Metadata/Items/Gems/SkillGemDash | Dash | 20 | 0 | true | true | false | 1 | nil | nil
+    gem: Second Wind | Metadata/Items/Gems/SupportGemSecondWind | SupportSecondWind | 20 | 0 | true | true | false | 1 | nil | nil
+    gem: Portal | Metadata/Items/Gems/SkillGemPortal | Portal | 2 | 20 | true | true | false | 1 | nil | nil
+  group: Body Armour |  | true | false | 2 | 1
+    gem: Blade Flurry | Metadata/Items/Gems/SkillGemChargedAttack | BladeFlurry | 21 | 23 | false | true | false | 1 | 3 | SummonedPhantasm
+    gem: Awakened Melee Physical Damage | Metadata/Items/Gems/SupportGemMeleePhysicalDamagePlus | SupportAwakenedMeleePhysicalDamage | 2 | 20 | true | true | false | 1 | nil | nil
+    gem: Awakened Brutality | Metadata/Items/Gems/SupportGemBrutalityPlus | SupportAwakenedBrutality | 2 | 20 | true | true | false | 1 | nil | nil
+    gem: General's Cry | Metadata/Items/Gems/SkillGemGeneralsCry | GeneralsCry | 21 | 23 | true | true | false | 1 | nil | nil
+    gem: Impale | Metadata/Items/Gems/SupportGemImpale | SupportImpale | 20 | 20 | true | true | false | 1 | nil | nil
+    gem: Pulverise | Metadata/Items/Gems/SupportGemPulverise | SupportPulverise | 20 | 20 | true | true | false | 1 | nil | nil
+    gem: Perforate | Metadata/Items/Gems/SkillGemPerforate | Perforate | 21 | 14 | true | true | false | 1 | 1 | nil
+  group: Weapon 2 |  | true | false | 1 | 1
+    gem: Berserk | Metadata/Items/Gems/SkillGemBerserk | Berserk | 20 | 23 | true | true | false | 1 | nil | nil
+  group: Weapon 2 |  | true | false | 1 | 1
+    gem: Blood and Sand | Metadata/Items/Gems/SkillGemBloodAndSand | BloodAndSand | 5 | 0 | true | true | false | 1 | nil | nil
+  group: Weapon 2 |  | true | false | 2 | 1
+    gem: Vaal Ancestral Warchief | nil | nil | 20 | 11 | true | true | true | 1 | nil | nil
+  group: Boots |  | true | false | 1 | 1
+    gem: Desecrate | Metadata/Items/Gems/SkillGemDesecrate | Desecrate | 20 | 0 | true | true | false | 1 | nil | nil
+    gem: Infused Channelling | Metadata/Items/Gems/SupportGemStormBarrier | SupportInfusedChannelling | 16 | 0 | true | true | false | 1 | nil | nil
+    gem: Cast while Channelling | Metadata/Items/Gems/SupportGemCastWhileChannelling | SupportCastWhileChannelling | 20 | 0 | true | true | false | 1 | nil | nil
+    gem: Cyclone | Metadata/Items/Gems/SkillGemCyclone | Cyclone | 20 | 0 | true | true | false | 1 | 1 | nil
+  group: Helmet |  | true | false | 1 | 1
+    gem: Molten Shell | Metadata/Items/Gems/SkillGemMoltenShell | MoltenShell | 10 | 0 | true | true | false | 1 | nil | nil
+    gem: Increased Duration | nil | nil | 20 | 0 | true | true | false | 1 | nil | nil
+    gem: Cast when Damage Taken | Metadata/Items/Gems/SupportGemCastOnDamageTaken | SupportCastWhenDamageTaken | 2 | 0 | true | true | false | 1 | nil | nil
+    gem: Summon Ice Golem | Metadata/Items/Gems/SkillGemSummonIceGolem | SummonIceGolem | 3 | 0 | true | true | false | 1 | nil | SummonedIceGolem
+item: 1 | RARE | Entropy Shard | Crimson Jewel
+  properties: 2149ce085ecc736f25f330a8bd01e9e791dfeaa15fd6a1c63dd5750ba4b0c1a7 | 81 | nil |  | nil | false
+  explicit: 20% increased Damage with Bleeding | nil
+  explicit: +12% to Global Critical Strike Multiplier | nil
+  explicit: +17% to Critical Strike Multiplier with One Handed Melee Weapons | nil
+  explicit: 7% increased maximum Life | nil
+item: 2 | RARE | Glyph Star | Medium Cluster Jewel
+  properties: 3f02b527d0acd77296a6cfe70494383e62a10b63beb78bf956fbc2c64ad59608 | 82 | nil |  | nil | false
+  enchant: Adds 5 Passive Skills | nil
+  enchant: 1 Added Passive Skill is a Jewel Socket | nil
+  enchant: Added Small Passive Skills grant: Exerted Attacks deal 20% increased Damage | nil
+  explicit: Added Small Passive Skills also grant: +4% to Chaos Resistance | nil
+  explicit: 1 Added Passive Skill is Provocateur | nil
+  explicit: 1 Added Passive Skill is Warning Call | nil
+item: 3 | RARE | Empyrean Hope | Medium Cluster Jewel
+  properties: bf2fd407fedc650f2ed506f54e54303796afe501fa6dc63db75dec9ad0c1800a | 83 | nil |  | nil | false
+  enchant: Adds 4 Passive Skills | nil
+  enchant: 1 Added Passive Skill is a Jewel Socket | nil
+  enchant: Added Small Passive Skills grant: Exerted Attacks deal 20% increased Damage | nil
+  explicit: Added Small Passive Skills also grant: +3% to Chaos Resistance | nil
+  explicit: Added Small Passive Skills also grant: +2% to Elemental Resistance | nil
+  explicit: 1 Added Passive Skill is Lead By Example | nil
+  explicit: 1 Added Passive Skill is Provocateur | nil
+item: 4 | RARE | Gale Shine | Crimson Jewel
+  properties: 7705319d1a0bf63bfd2dfeeec0e107ef8d95f4fe17fbdf68815b0887d0f1afa3 | 70 | nil |  | nil | false
+  explicit: 7% increased maximum Life | nil
+  explicit: 17% increased Critical Strike Chance with Lightning Skills | nil
+  explicit: +10% to Global Critical Strike Multiplier | nil
+  explicit: +14% to Melee Critical Strike Multiplier | nil
+item: 5 | RARE | Bramble Essence | Large Cluster Jewel
+  properties: b5ac208d3d11677ea481f3453e35f1a646cabb7b4bbc6a1482a08485db042a54 | 69 | nil |  | nil | false
+  enchant: Adds 8 Passive Skills | nil
+  enchant: 2 Added Passive Skills are Jewel Sockets | nil
+  enchant: Added Small Passive Skills grant: 12% increased Attack Damage while holding a Shield | nil
+  explicit: Added Small Passive Skills also grant: 1% increased Attack Speed | nil
+  explicit: 1 Added Passive Skill is Advance Guard | nil
+  explicit: 1 Added Passive Skill is Precise Retaliation | nil
+  explicit: 1 Added Passive Skill is Smite the Weak | nil
+item: 6 | RARE | Sol Spark | Medium Cluster Jewel
+  properties: 0030143e8dd7199ec1c7af0c49effa14f0e3a2eb2d4f0fc21c77349c4b5bdaae | 84 | nil |  | nil | false
+  enchant: Adds 5 Passive Skills | nil
+  enchant: 1 Added Passive Skill is a Jewel Socket | nil
+  enchant: Added Small Passive Skills grant: Exerted Attacks deal 20% increased Damage | nil
+  explicit: Added Small Passive Skills also grant: +3 to All Attributes | nil
+  explicit: 1 Added Passive Skill is Provocateur | nil
+  explicit: 1 Added Passive Skill is Warning Call | nil
+item: 7 | RARE | Pandemonium Glimmer | Medium Cluster Jewel
+  properties: 432e757fa6482f31931266f5945c76490b4552399020dd6c8d62ae7d02c1395d | 86 | nil |  | nil | true
+  enchant: Adds 5 Passive Skills | nil
+  enchant: 1 Added Passive Skill is a Jewel Socket | nil
+  enchant: Added Small Passive Skills grant: Exerted Attacks deal 20% increased Damage | nil
+  implicit: Overwhelm 2% Physical Damage Reduction | nil
+  explicit: Added Small Passive Skills also grant: +7% to Fire Resistance | nil
+  explicit: Added Small Passive Skills also grant: +2% to Lightning Resistance | nil
+  explicit: 1 Added Passive Skill is Haunting Shout | nil
+  explicit: 1 Added Passive Skill is Mob Mentality | nil
+item: 8 | RARE | Bramble Ruin | Crimson Jewel
+  properties: 2c413cb15fea655daef5d269d16ff1612f8c8326b8f94ca4c2267a3e7075e061 | 85 | nil |  | nil | true
+  explicit: +9% to Global Critical Strike Multiplier | nil
+  explicit: +17% to Critical Strike Multiplier with One Handed Melee Weapons | nil
+  explicit: 7% increased maximum Life | nil
+  explicit: +2 Life gained for each Enemy hit by your Attacks | nil
+item: 9 | UNIQUE | Kitava's Teachings | Small Cluster Jewel
+  properties: a9bf71a613bb826a7ba43214a9e47f736cc3fc479f9e794613b989564cbfa904 | 73 | nil |  | nil | true
+  explicit: Adds Disciple of Kitava | nil
+item: 10 | RARE | Soul Cut | Large Cluster Jewel
+  properties: 1b14022854ccc2851284554949c173bb9bbd62d49a54a412ff5434fce251791e | 81 | nil |  | nil | false
+  enchant: Adds 8 Passive Skills | nil
+  enchant: 2 Added Passive Skills are Jewel Sockets | nil
+  enchant: Added Small Passive Skills grant: 12% increased Physical Damage | nil
+  explicit: Added Small Passive Skills also grant: +3 to Intelligence | nil
+  explicit: 1 Added Passive Skill is Furious Assault | nil
+  explicit: 1 Added Passive Skill is Iron Breaker | nil
+  explicit: 1 Added Passive Skill is Master the Fundamentals | nil
+item: 11 | RARE | Eagle Sliver | Crimson Jewel
+  properties: da54797312d94ef912f62704722457c84950ca7edf09e7edb7469c9dbce9c4f5 | 82 | nil |  | nil | true
+  explicit: +11% to Global Critical Strike Multiplier | nil
+  explicit: +16% to Critical Strike Multiplier with One Handed Melee Weapons | nil
+  explicit: 6% increased maximum Life | nil
+  explicit: 10% increased Projectile Damage | nil
+item: 12 | UNIQUE | Watcher's Eye | Prismatic Jewel
+  properties: c9b89954dc9242248ee84b5f9a0f74f15a7c67f0356d34395c0d493777364873 | 85 | nil |  | nil | false
+  explicit: 6% increased maximum Energy Shield | nil
+  explicit: 6% increased maximum Life | nil
+  explicit: 5% increased maximum Mana | nil
+  explicit: +28% to Critical Strike Multiplier while affected by Precision | nil
+  explicit: 48% increased Attack Physical Damage while using Pride | nil
+item: 13 | UNIQUE | Hands of the High Templar | Crusader Gloves
+  properties: 8d357b3a859e0454882e0c4130e6c66da5eb6d37727c8472e648f78229aa03ce | 85 | 20 | W-R-W-W | nil | true
+  implicit: Curse Enemies with Vulnerability on Hit, with 44% increased Effect | nil
+  implicit: Attacks have +0.77% to Critical Strike Chance | nil
+  explicit: Can be modified while Corrupted | nil
+  explicit: Can have up to 5 Implicit Modifiers while Item has this Modifier | nil
+  explicit: 167% increased Armour and Energy Shield | nil
+  explicit: 12% increased maximum Life | nil
+  explicit: +24% to Fire and Lightning Resistances | nil
+item: 14 | UNIQUE | Paradoxica | Vaal Rapier
+  properties: a0b72090b5d6e5d80eaaf47a3092626b8e949f8138e249770315e66c2ce0c5ff | 83 | 48 | G-G-R | nil | true
+  implicit: +25% to Global Critical Strike Multiplier | nil
+  explicit: Attacks with this Weapon deal Double Damage | nil
+  explicit: 91% increased Physical Damage | nil
+  explicit: 16% increased Attack Speed | nil
+  explicit: +18% to Quality | nil
+  explicit: 16% chance to Poison on Hit | nil
+item: 15 | RARE | Beast Clasp | Turquoise Amulet
+  properties: f998c984e54a12e9f21671ef9a1cafa725784a16aa20d3f2834e4bb59f23df6d | 84 | nil |  | nil | false
+  enchant: Allocates Swift Skewering | nil
+  implicit: +24 to Dexterity and Intelligence | nil
+  explicit: +49 to Dexterity | nil
+  explicit: Adds 14 to 27 Physical Damage to Attacks | nil
+  explicit: 20% increased Cold Damage | nil
+  explicit: +15% to all Elemental Resistances | nil
+item: 16 | RARE | Oblivion Cloak | Astral Plate
+  properties: 883c8517cf572067e0aa54197388deee74333e3da0a387df83c235f661e76965 | 100 | 30 | W-W-W-W-W-W | nil | false
+  enchant: Quality does not increase Defences | nil
+  enchant: Grants +1 to Maximum Life per 2% Quality | nil
+  implicit: +12% to all Elemental Resistances | nil
+  implicit: Item sells for much more to vendors | nil
+  explicit: +122 to maximum Life | nil
+  explicit: 12% increased maximum Life | nil
+  explicit: Regenerate 1.7 Life per second | nil
+  explicit: +48% to Cold Resistance | nil
+  explicit: Attacks have +1.17% to Critical Strike Chance | nil
+  explicit: 32% chance to Avoid Elemental Ailments | nil
+  explicit: 26% chance to Avoid being Stunned | nil
+item: 17 | UNIQUE | Redblade Banner | Painted Tower Shield
+  properties: 869845669596b94a3d02b23c6e91d262f890c61ae96bfffa08beea9660a8e6a8 | 71 | 0 | W W W | nil | false
+  implicit: +30 to maximum Life | nil
+  explicit: 93% increased Armour | nil
+  explicit: +59 to maximum Life | nil
+  explicit: 20% increased Taunt Duration | nil
+  explicit: +5% Chance to Block | nil
+  explicit: 50% increased Warcry Cooldown Recovery Rate | nil
+  explicit: Warcries have infinite Power | nil
+item: 18 | UNIQUE | Lion's Roar | Granite Flask
+  properties: 192c8cbcb476f757313701cfb598049d64b65b8c731e3bd99c539baac4b0e2d9 | 82 | 0 |  | nil | false
+  explicit: Adds Knockback to Melee Attacks during Flask effect | nil
+  explicit: Knocks Back Enemies in an Area when you use a Flask | nil
+  explicit: 75% chance to cause Enemies to Flee on use | nil
+  explicit: 22% more Melee Physical Damage during effect | nil
+item: 19 | RARE | Loath Road | Two-Toned Boots (Armour/Evasion)
+  properties: 149ab64c5a5f2882a191f4fd9963b88abef84b6656080893b283a3e63a473a2d | 84 | 0 | W-B-G-G | nil | false
+  implicit: +12% to Fire and Cold Resistances | nil
+  explicit: Socketed Gems are Supported by Level 20 Fortify | nil
+  explicit: +42% to Fire Resistance | nil
+  explicit: +41% to Lightning Resistance | nil
+  explicit: 30% increased Movement Speed | nil
+  explicit: +20% to Fire and Cold Resistances | nil
+item: 20 | UNIQUE | Abyssus | Ezomyte Burgonet
+  properties: e05ccf5cb05dfbd3510eb415159af2681966b957111be021358644f9e11f47a5 | 73 | 20 | R-R-R-G | nil | false
+  enchant: General's Cry has +1 to maximum number of Mirage Warriors | nil
+  explicit: +22 to all Attributes | nil
+  explicit: Adds 40 to 60 Physical Damage to Attacks | nil
+  explicit: +121% to Melee Critical Strike Multiplier | nil
+  explicit: 104% increased Armour | nil
+  explicit: 41% increased Physical Damage taken | nil
+item: 21 | UNIQUE | Bottled Faith | Sulphur Flask
+  properties: ac3558845a56bbdfe037f880e69281c9da896ffc00fb12f04d43d8716fc72411 | 85 | 0 |  | nil | false
+  implicit: Creates Consecrated Ground on Use | nil
+  explicit: 44% increased Duration | nil
+  explicit: Consecrated Ground created by this Flask has Tripled Radius | nil
+  explicit: +1.79% to Critical Strike Chance against Enemies on Consecrated Ground during Effect | nil
+  explicit: Consecrated Ground created during Effect applies 9% increased Damage taken to Enemies | nil
+item: 22 | UNIQUE | The Hidden Blade | Ambusher
+  properties: 94a61656ba3ff818d3932de4bd7806c643deb923aab04c5f574db2e94029d8a0 | 84 | 0 | G G G | nil | false
+  implicit: 30% increased Global Critical Strike Chance | nil
+  explicit: Trigger Level 20 Unseen Strike every 0.5 seconds while Phasing | nil
+  explicit: +23 to Dexterity | nil
+  explicit: 233% increased Physical Damage | nil
+  explicit: 30% reduced Attack Speed while Phasing | nil
+item: 23 | MAGIC | nil | Quicksilver Flask
+  properties: dca8161f5a90229f17e7d0500a7eadce6e4d6126c514cdb57268a5b4d2c042ee | 42 | 0 |  | nil | false
+  explicit: +17 to Maximum Charges | nil
+  explicit: 29% increased Movement Speed during Flask effect | nil
+item: 24 | MAGIC | nil | Divine Life Flask
+  properties: 65cf591c50c747bef1be3071e2b6feb16e25d6a5df698ab2830e715db7b63206 | 70 | 0 |  | nil | false
+  explicit: 66% reduced Amount Recovered | nil
+  explicit: Instant Recovery | nil
+  explicit: Immunity to Bleeding during Flask effect | nil
+  explicit: Removes Bleeding on use | nil
+item: 25 | MAGIC | nil | Diamond Flask
+  properties: c7b914cd20712cc93b4e7207121bb41af113e9209e79e64edde5e790680de175 | 54 | 0 |  | nil | false
+  explicit: 22% reduced Charges used | nil
+  explicit: Immunity to Freeze and Chill during Flask effect | nil
+  explicit: Removes Freeze and Chill on use | nil
+item: 26 | RARE | Blight Whorl | Steel Ring
+  properties: 1bbf6988bc5ea8cdc04543f88d91a0f746aba548a0f7186ea939f394fb746827 | 84 | nil |  | nil | false
+  enchant: Your Scout Towers have 25% increased Range | nil
+  implicit: Adds 4 to 16 Physical Damage to Attacks | nil
+  explicit: Adds 12 to 19 Physical Damage to Attacks | nil
+  explicit: +78 to maximum Life | nil
+  explicit: +9% to all Elemental Resistances | nil
+  explicit: +39% to Lightning Resistance | nil
+  explicit: Channelling Skills have -3 to Total Mana Cost | nil
+item: 27 | RARE | Blight Eye | Steel Ring
+  properties: 241c4afd9fdad62137cb31f2a968c69f1e65fddaf619dd20bb9b31176e41b105 | 83 | nil |  | nil | false
+  enchant: Your Scout Towers have 25% increased Range | nil
+  implicit: Adds 4 to 16 Physical Damage to Attacks | nil
+  explicit: +55 to Strength | nil
+  explicit: +52 to Dexterity | nil
+  explicit: Adds 6 to 14 Physical Damage to Attacks | nil
+  explicit: +71 to maximum Life | nil
+  explicit: 11% increased Rarity of Items found | nil
+  explicit: +11% to all Elemental Resistances | nil
+item: 28 | UNIQUE | The Iron Mass | Gladius
+  properties: 44466a17300e5702c7e132e812b42e8df006493e9ce35c9368acf7f5f1a72558 | 84 | 0 | R | nil | false
+  implicit: 40% increased Global Accuracy Rating | nil
+  explicit: 149% increased Physical Damage | nil
+  explicit: 14% increased Attack Speed | nil
+  explicit: Unholy Might | nil
+  explicit: 22% chance to inflict Withered for 2 seconds on Hit with this Weapon | nil
+  explicit: Summoned Skeleton Warriors wield a copy of this Weapon while in your Main Hand | nil
+  explicit: Summoned Skeleton Warriors deal Triple Damage with this | nil
+  explicit: Weapon if you've Hit with this Weapon Recently | nil
+item: 29 | UNIQUE | Ryslatha's Coil | Studded Belt
+  properties: 82cfd5fc6f9913353df16ff29264b0aefbb13c50b2684602ce663de625ea8929 | 71 | nil |  | nil | false
+  implicit: 27% increased Stun Duration on Enemies | nil
+  explicit: +30 to Strength | nil
+  explicit: 48% more Maximum Physical Attack Damage | nil
+  explicit: 36% less Minimum Physical Attack Damage | nil
+  explicit: Adds 1 to 20 Physical Damage to Attacks | nil
+  explicit: +83 to maximum Life | nil
+  explicit: Gain 50 Life when you Stun an Enemy | nil
+activeItemSet: 1
+itemSet: 1 | Default | false
+  slot: Amulet | 15 | false
+  slot: Belt | 29 | false
+  slot: Body Armour | 16 | false
+  slot: Boots | 19 | false
+  slot: Flask 1 | 24 | true
+  slot: Flask 2 | 25 | true
+  slot: Flask 3 | 23 | true
+  slot: Flask 4 | 21 | true
+  slot: Flask 5 | 18 | true
+  slot: Gloves | 13 | false
+  slot: Helmet | 20 | false
+  slot: Ring 1 | 27 | false
+  slot: Ring 2 | 26 | false
+  slot: Weapon 1 | 14 | false
+  slot: Weapon 1 Swap | 22 | false
+  slot: Weapon 2 | 17 | false
+  slot: Weapon 2 Swap | 28 | false
+activeSpec: 1
+spec: nil | 3_13 | 1 | 2 | 0
+  nodes: 224,476,1340,2225,2491,3644,5152,5233,5865,6289,7082,8592,9271,10532,10594,12795,13714,14001,14056,14930,14993,15868,16380,18302,18552,18901,20551,22627,22703,23090,23984,24383,24914,24970,25367,25933,26712,26725,28475,29294,29353,30380,30691,30733,31080,31257,32251,32739,33287,33582,34009,34191,34400,35053,35288,36047,37501,37647,38664,38999,39023,43374,43833,44169,46519,46578,47175,47426,48287,48438,48807,49080,49178,49412,49415,50024,50515,50904,53118,53987,55166,55190,55485,55676,56355,56370,56460,57839,57992,58449,58831,59494,59920,59928,60529,61050,61198,61666,62319,62429,63048,63282,63673,63723,64024,65680,65682,65690,65696,65698,65701,65702,65706,65744,65746,65754,65760,65762,65770,66704,66706,66714,66752,66768,66771,66777
+  dropped: 
+  jewel: 2491 | 10
+  jewel: 10532 | 7
+  jewel: 14993 | 1
+  jewel: 23984 | 8
+  jewel: 24970 | 4
+  jewel: 26725 | 11
+  jewel: 28475 | 12
+  jewel: 44169 | 6
+  jewel: 46519 | 3
+  jewel: 49080 | 2
+  jewel: 55190 | 5
+  jewel: 61666 | 9

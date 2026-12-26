@@ -1,0 +1,190 @@
+level: 99
+bandit: None
+pantheon: None | None
+mainSocketGroup: 5
+activeSkillSet: 1
+skillSet: 1 | nil
+  group: Weapon 2 | nil | true | false | 1 | 1
+    gem: Flame Dash | Metadata/Items/Gems/SkillGemFlameDash | FlameDash | 20 | 20 | true | true | true | 1 | nil | nil
+    gem: Increased Area of Effect | Metadata/Items/Gems/SupportGemIncreasedAreaOfEffect | SupportIncreasedAreaOfEffect | 20 | 20 | true | true | true | 1 | nil | nil
+    gem: Clarity | Metadata/Items/Gems/SkillGemClarity | Clarity | 5 | 0 | true | true | true | 1 | nil | nil
+  group: Weapon 1 | nil | true | false | 1 | 1
+    gem: Storm Brand | Metadata/Items/Gems/SkillGemStormBrand | StormBrand | 20 | 0 | true | true | true | 1 | nil | nil
+    gem: Increased Critical Strikes | Metadata/Items/Gems/SupportGemIncreasedCriticalStrikes | SupportIncreasedCriticalStrikes | 20 | 0 | true | true | true | 1 | nil | nil
+    gem: Cold Snap | Metadata/Items/Gems/SkillGemColdSnap | ColdSnap | 20 | 0 | true | true | true | 1 | nil | nil
+  group: Gloves | nil | true | false | 1 | 1
+    gem: Enduring Cry | Metadata/Items/Gems/SkillGemEnduringCry | EnduringCry | 20 | 20 | true | true | true | 1 | nil | nil
+    gem: Second Wind | Metadata/Items/Gems/SupportGemSecondWind | SupportSecondWind | 20 | 0 | true | true | true | 1 | nil | nil
+    gem: Frost Bomb | Metadata/Items/Gems/SkillGemFrostBomb | FrostBomb | 20 | 20 | true | true | true | 1 | nil | nil
+    gem: Arcane Surge | Metadata/Items/Gems/SupportGemArcaneSurge | SupportArcaneSurge | 2 | 20 | true | true | true | 1 | nil | nil
+  group: Boots | nil | true | false | 1 | 1
+    gem: Shield Charge | Metadata/Items/Gems/SkillGemShieldCharge | ShieldCharge | 20 | 0 | true | true | true | 1 | nil | nil
+    gem: Fortify | Metadata/Items/Gems/SupportGemFortify | SupportFortify | 20 | 0 | true | true | true | 1 | nil | nil
+    gem: Faster Attacks | Metadata/Items/Gems/SupportGemFasterAttack | SupportFasterAttacks | 20 | 0 | true | true | true | 1 | nil | nil
+  group: Body Armour | nil | true | false | 1 | 1
+    gem: Hypothermia | Metadata/Items/Gems/SupportGemDamageAgainstChilled | SupportHypothermia | 20 | 10 | true | true | true | 1 | nil | nil
+    gem: Controlled Destruction | Metadata/Items/Gems/SupportGemControlledDestruction | SupportControlledDestruction | 20 | 20 | true | true | true | 1 | nil | nil
+    gem: Swift Affliction | Metadata/Items/Gems/SupportGemRapidDecay | SupportSwiftAffliction | 20 | 0 | true | true | true | 1 | nil | nil
+    gem: Efficacy | Metadata/Items/Gems/SupportGemEfficacy | SupportEfficacy | 20 | 20 | true | true | true | 1 | nil | nil
+    gem: Concentrated Effect | Metadata/Items/Gems/SupportGemConcentratedEffect | SupportConcentratedEffect | 21 | 0 | true | true | true | 1 | nil | nil
+    gem: Vortex | Metadata/Items/Gems/SkillGemFrostBoltNova | Vortex | 21 | 0 | true | true | true | 1 | nil | nil
+  group: Helmet | nil | true | false | 1 | 1
+    gem: Flesh and Stone | Metadata/Items/Gems/SkillGemFleshAndStone | FleshAndStone | 20 | 0 | true | true | true | 1 | nil | nil
+    gem: Enlighten | Metadata/Items/Gems/SupportGemAdditionalXP | SupportEnlighten | 3 | 20 | true | true | true | 1 | nil | nil
+    gem: Temporal Chains | Metadata/Items/Gems/SkillGemTemporalChains | TemporalChains | 20 | 0 | true | true | true | 1 | nil | nil
+    gem: Enfeeble | Metadata/Items/Gems/SkillGemEnfeeble | Enfeeble | 20 | 0 | true | true | true | 1 | nil | nil
+item: 1 | RARE | Loath Sanctuary | Vaal Spirit Shield
+  properties: fc24691eb70b5a54708e71b8142ebbbc86143ec938445222927b525295777c27 | 83 | 0 | B-B-B | nil | true
+  implicit: 9% increased Spell Damage | nil
+  explicit: +54 to Intelligence | nil
+  explicit: 30% increased Energy Shield | nil
+  explicit: +87 to maximum Life | nil
+  explicit: +1 to Level of all Cold Spell Skill Gems | nil
+  explicit: +11% to all Elemental Resistances | nil
+  explicit: +43% to Cold Resistance | nil
+item: 2 | RARE | Apocalypse Noose | Citrine Amulet
+  properties: f6eb3e5726a37508693267904e020215c25f9267e1fe4df45f2455e2220808c9 | 83 | nil |  | nil | false
+  enchant: Allocates Prodigal Perfection | nil
+  implicit: +16 to Strength and Dexterity | nil
+  explicit: +43 to Strength | nil
+  explicit: +44 to maximum Energy Shield | nil
+  explicit: +9% to all Elemental Resistances | nil
+  explicit: +11% to Fire Resistance | nil
+  explicit: +46 to maximum Life | nil
+item: 3 | RARE | Maelstrom Cry | Imbued Wand
+  properties: ced098a69068af80586640953702e39c51e8ab027e80b7b3a9097b446b93cc06 | 71 | 0 | B-B-B | nil | false
+  implicit: 37% increased Spell Damage | nil
+  explicit: +9% to Damage over Time Multiplier | nil
+  explicit: Adds 8 to 12 Fire Damage to Spells | nil
+  explicit: 5% increased Cast Speed | nil
+  explicit: +1 to Level of all Cold Spell Skill Gems | nil
+  explicit: +6 Life gained on Kill | nil
+  explicit: +19% to Cold Damage over Time Multiplier | nil
+item: 4 | RARE | Kraken Snare | Studded Belt
+  properties: 2165cbcab4ec4a110e9cbec3c6d71e96767fdc39acf5849465e0623b95fb4032 | 75 | nil |  | nil | false
+  implicit: 23% increased Stun Duration on Enemies | nil
+  explicit: +317 to Armour | nil
+  explicit: +46 to maximum Energy Shield | nil
+  explicit: +92 to maximum Life | nil
+  explicit: +29% to Chaos Resistance | nil
+  explicit: +14% to Lightning and Chaos Resistances | nil
+item: 5 | RARE | Hate Band | Paua Ring
+  properties: 46e05e600e119a447a18a720e9e49cf1132316c9125b7ad434971194b11d7182 | 72 | nil |  | nil | false
+  implicit: +29 to maximum Mana | nil
+  explicit: +14 to all Attributes | nil
+  explicit: +68 to Evasion Rating | nil
+  explicit: +31 to maximum Energy Shield | nil
+  explicit: +78 to maximum Life | nil
+  explicit: +41% to Lightning Resistance | nil
+  explicit: +13% to Fire and Chaos Resistances | nil
+item: 6 | RARE | Gloom Hold | Coral Ring
+  properties: efc86ac7b5df717bfdbaea47dd45f77c40526efae46a3900b62c776bb4d6e160 | 63 | nil |  | nil | false
+  implicit: +30 to maximum Life | nil
+  explicit: +7 to maximum Energy Shield | nil
+  explicit: +78 to maximum Life | nil
+  explicit: Regenerate 13.4 Life per second | nil
+  explicit: +23 to maximum Mana | nil
+  explicit: +23% to Cold Resistance | nil
+  explicit: +15% to Fire and Chaos Resistances | nil
+item: 7 | RARE | Woe Caress | Fingerless Silk Gloves
+  properties: 281a01ce242357b1e05cc57bfbee1cbb543a49f582b2aa4b4b432efcb4506270 | 78 | 0 | R-G-B-B | nil | false
+  implicit: 16% increased Spell Damage | nil
+  explicit: Adds 1 to 23 Lightning Damage to Attacks | nil
+  explicit: +92 to maximum Life | nil
+  explicit: +24% to Fire Resistance | nil
+  explicit: +2 Life gained for each Enemy hit by your Attacks | nil
+  explicit: +15% to Fire and Chaos Resistances | nil
+item: 9 | RARE | Invasion Road | Hydrascale Boots
+  properties: 7fca9e5aeb030c8de363c489795235118fa08ffd60e0b0805509be8864893d09 | 80 | 20 | G-R-R-G | nil | false
+  explicit: +11 to Dexterity | nil
+  explicit: 47% increased Armour and Evasion | nil
+  explicit: +88 to maximum Life | nil
+  explicit: +27% to Chaos Resistance | nil
+  explicit: 30% increased Movement Speed | nil
+  explicit: +15% to Fire and Chaos Resistances | nil
+item: 10 | RARE | Gale Ward | Quilted Jacket
+  properties: dafc394c025c87f7df806c8c92c938c8125b923c3db138e39f82e8503e932a50 | 61 | 20 | G-B-G-B-B-B | nil | false
+  explicit: 32% reduced Attribute Requirements | nil
+  explicit: +124 to maximum Life | nil
+  explicit: +58 to maximum Mana | nil
+  explicit: +33% to Cold Resistance | nil
+  explicit: +40% to Lightning Resistance | nil
+  explicit: Reflects 10 Physical Damage to Melee Attackers | nil
+item: 11 | UNIQUE | Heretic's Veil | Deicide Mask
+  properties: 9441019ae9c688a0c2be333c1c14d036ee380552ff7b1aa9302da663729aa481 | 70 | 20 | R-B-G-B | nil | false
+  enchant: 24% increased Earthquake Area of Effect | nil
+  explicit: +1 to Level of Socketed Curse Gems | nil
+  explicit: Socketed Gems are Supported by Level 22 Blasphemy | nil
+  explicit: Socketed Curse Gems have 12% reduced Mana Reservation | nil
+  explicit: 110% increased Evasion and Energy Shield | nil
+  explicit: +44 to maximum Energy Shield | nil
+item: 12 | MAGIC | nil | Quicksilver Flask
+  properties: eaed046cc0971c1090c2146e62ef5b9443b8cbab6b7adceaf0a5e6d5dea722c7 | 3 | 0 |  | nil | false
+  explicit: 31% increased Charge Recovery | nil
+  explicit: Immunity to Bleeding during Flask effect | nil
+  explicit: Removes Bleeding on use | nil
+item: 13 | MAGIC | nil | Granite Flask
+  properties: 9267e88908433221dd05de9fcc775d17d157db91cd8333aa36bca2cd2d7bdaa5 | 54 | 20 |  | nil | false
+  explicit: 21% reduced Charges used | nil
+  explicit: Immunity to Freeze and Chill during Flask effect | nil
+  explicit: Removes Freeze and Chill on use | nil
+item: 14 | MAGIC | nil | Silver Flask
+  properties: d5deeb09581ef0ce0d16f4a50014148dde90a9290c5de94d113bfcb3133f7293 | 31 | 0 |  | nil | false
+  explicit: 25% increased Charge Recovery | nil
+  explicit: Immune to Poison during Flask Effect | nil
+  explicit: Removes Poison on use | nil
+item: 15 | MAGIC | nil | Eternal Life Flask
+  properties: 2d887378e1162109008ca16d742df9828074f9901adfd8ccd69503c1aa36d391 | 65 | 0 |  | nil | false
+  explicit: 50% reduced Amount Recovered | nil
+  explicit: 135% increased Recovery rate | nil
+  explicit: 50% of Recovery applied Instantly | nil
+  explicit: 11% increased Attack Speed during Flask effect | nil
+item: 16 | MAGIC | nil | Divine Mana Flask
+  properties: 02765758e562eb2fad64ec7f02e23d8a2d911bed4a7c72d38e17ec0cc8b20253 | 73 | 20 |  | nil | false
+  explicit: 30% reduced Amount Recovered | nil
+  explicit: Immune to Curses during Flask effect | nil
+  explicit: Removes Curses on use | nil
+  explicit: 30% reduced Duration | nil
+  explicit: Flask Effect is not removed at Full Mana | nil
+  explicit: Flask Effect does not Queue | nil
+item: 17 | RARE | Cataclysm Stone | Cobalt Jewel
+  properties: 949f96690b56595beceb512b5d9977d4fffd742690bc631defc0187caa6d8640 | 72 | nil |  | nil | false
+  explicit: +4% to Cold Damage over Time Multiplier | nil
+  explicit: 7% increased maximum Life | nil
+  explicit: 3% reduced Mana Cost of Skills | nil
+item: 18 | RARE | Pandemonium Joy | Viridian Jewel
+  properties: 8ff6536191b464f5299f5cb13f9dd5c072df47205015bd9970562bfbd2a6ec00 | 71 | nil |  | nil | false
+  implicit: 1% of Damage taken Recouped as Mana | nil
+  explicit: +3% to Cold Damage over Time Multiplier | nil
+  explicit: 6% increased maximum Life | nil
+  explicit: 13% increased Mana Regeneration Rate | nil
+  explicit: +10% to all Elemental Resistances | nil
+item: 19 | RARE | Honour Vessel | Cobalt Jewel
+  properties: effce7692e503b9cb919ee1cc722ce729e5a4ef09b6c309c8722b736f9cc7b1a | 68 | nil |  | nil | false
+  explicit: +4% to Cold Damage over Time Multiplier | nil
+  explicit: 5% increased Cast Speed with Lightning Skills | nil
+  explicit: 5% increased maximum Life | nil
+activeItemSet: 1
+itemSet: 1 | Default | false
+  slot: Amulet | 2 | false
+  slot: Belt | 4 | false
+  slot: Body Armour | 10 | false
+  slot: Boots | 9 | false
+  slot: Flask 1 | 15 | true
+  slot: Flask 2 | 13 | true
+  slot: Flask 3 | 14 | true
+  slot: Flask 4 | 12 | true
+  slot: Flask 5 | 16 | true
+  slot: Gloves | 7 | false
+  slot: Helmet | 11 | false
+  slot: Ring 1 | 5 | false
+  slot: Ring 2 | 6 | false
+  slot: Weapon 1 | 3 | false
+  slot: Weapon 2 | 1 | false
+activeSpec: 1
+spec: nil | 3_13 | 3 | 1 | 0
+  nodes: 1031,1203,1767,1822,2292,3452,3656,4184,4367,4397,4502,4973,5129,5972,6712,7388,8001,8833,8948,9864,9877,10031,10490,11162,11420,12536,13009,13714,14936,15064,15073,15365,15711,16775,17018,17579,17735,17821,18378,18769,18865,19501,19635,19939,21075,21170,21330,21460,21575,21835,21934,21958,22088,22090,22473,24050,25058,26866,27096,27203,27659,27929,30338,31344,31875,31984,32345,32417,32710,33296,33435,33479,33755,35894,36226,36412,36634,36774,36858,36949,37127,37671,38190,38805,38900,38995,39085,39648,40609,40644,40705,41263,41472,41989,42583,42686,42760,43242,44184,44799,44955,46408,46896,46910,47251,47630,48362,48778,49254,51212,53279,53456,53732,54447,54694,55247,55332,55485,56186,57264,58198,60398,61308,61320,61419,61471,61653,62021,63799,63976,65034,65167
+  dropped: 
+  jewel: 36634 | 17
+  jewel: 41263 | 19
+  jewel: 61419 | 18
