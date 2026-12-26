@@ -1,0 +1,299 @@
+level: 100
+bandit: None
+pantheon: None | None
+mainSocketGroup: 5
+activeSkillSet: 1
+skillSet: 1 | nil
+  group: Boots |  | true | false | 3 | 1
+    gem: Hatred | Metadata/Items/Gems/SkillGemHatred | Hatred | 21 | 0 | true | true | false | 1 | nil | nil
+    gem: Herald of Ice | Metadata/Items/Gems/SkillGemHeraldOfIce | HeraldOfIce | 21 | 23 | true | true | false | 1 | nil | nil
+    gem: Zealotry | Metadata/Items/Gems/SkillGemSpellDamageAura | Zealotry | 21 | 20 | true | true | false | 1 | nil | nil
+    gem: Enlighten | Metadata/Items/Gems/SupportGemAdditionalXP | SupportEnlighten | 4 | 10 | true | true | false | 1 | nil | nil
+  group: Helmet |  | true | false | 1 | 1
+    gem: Dash | Metadata/Items/Gems/SkillGemDash | Dash | 20 | 20 | true | true | false | 1 | nil | nil
+    gem: Second Wind | Metadata/Items/Gems/SupportGemSecondWind | SupportSecondWind | 20 | 20 | true | true | false | 1 | nil | nil
+    gem: Arcane Surge | Metadata/Items/Gems/SupportGemArcaneSurge | SupportArcaneSurge | 6 | 20 | true | true | false | 1 | nil | nil
+  group: Helmet |  | true | false | 1 | 1
+    gem: Summon Ice Golem | Metadata/Items/Gems/SkillGemSummonIceGolem | SummonIceGolem | 21 | 20 | true | true | false | 1 | nil | SummonedIceGolem
+  group: Weapon 1 |  | true | false | 2 | 2
+    gem: Frost Bomb | Metadata/Items/Gems/SkillGemFrostBomb | FrostBomb | 19 | 20 | true | true | false | 1 | nil | nil
+    gem: Ice Spear | Metadata/Items/Gems/SkillGemIceSpear | IceSpear | 21 | 23 | true | true | false | 1 | 4 | nil
+    gem: Frostbite | Metadata/Items/Gems/SkillGemFrostbite | Frostbite | 21 | 23 | true | true | false | 1 | nil | nil
+  group: Body Armour |  | true | false | 3 | 3
+    gem: Cyclone | Metadata/Items/Gems/SkillGemCyclone | Cyclone | 21 | 20 | true | true | false | 1 | nil | nil
+    gem: Awakened Cast On Critical Strike | Metadata/Items/Gems/SupportGemCastOnCritPlus | SupportAwakenedCastOnCriticalStrike | 6 | 20 | true | true | false | 1 | nil | nil
+    gem: Awakened Greater Multiple Projectiles | Metadata/Items/Gems/SupportGemGreaterMultipleProjectilesPlus | SupportAwakenedGreaterMultipleProjectiles | 5 | 20 | true | true | false | 1 | nil | nil
+    gem: Freezing Pulse | Metadata/Items/Gems/SkillGemFreezingPulse | FreezingPulse | 21 | 20 | true | true | false | 1 | nil | nil
+    gem: Power Charge On Critical | Metadata/Items/Gems/SupportGemPowerChargeOnCrit | SupportPowerChargeOnCritical | 21 | 20 | true | true | false | 1 | 1 | SkitterbotCold
+    gem: Ice Spear | Metadata/Items/Gems/SkillGemIceSpear | IceSpear | 21 | 23 | true | true | false | 1 | 4 | nil
+  group: Weapon 2 |  | true | false | 1 | 1
+    gem: Ice Spear | Metadata/Items/Gems/SkillGemIceSpear | IceSpear | 21 | 23 | true | true | false | 1 | 4 | nil
+    gem: Awakened Greater Multiple Projectiles | Metadata/Items/Gems/SupportGemGreaterMultipleProjectilesPlus | SupportAwakenedGreaterMultipleProjectiles | 5 | 20 | true | true | false | 1 | nil | nil
+    gem: Awakened Controlled Destruction | Metadata/Items/Gems/SupportGemControlledDestructionPlus | SupportAwakenedControlledDestruction | 6 | 20 | true | true | false | 1 | 1 | SkitterbotCold
+  group: Gloves |  | true | false | 4 | 1
+    gem: Vaal Righteous Fire | Metadata/Items/Gems/SkillGemVaalRighteousFire | VaalRighteousFire | 21 | 0 | true | true | false | 1 | nil | nil
+    gem: Precision | Metadata/Items/Gems/SkillGemPrecision | Precision | 20 | 20 | true | true | false | 1 | nil | nil
+    gem: Blood Magic | nil | nil | 21 | 8 | true | true | false | 1 | nil | nil
+    gem: Vaal Discipline | Metadata/Items/Gems/SkillGemVaalDiscipline | VaalDiscipline | 21 | 0 | true | true | true | 1 | nil | nil
+item: 1 | UNIQUE | Watcher's Eye | Prismatic Jewel
+  properties: 40f9711d5bd7ad2bcbddaf71c705607aef0eecd3dcadaafec6c0192f79b82863 | 86 | nil |  | nil | false
+  explicit: 5% increased maximum Energy Shield | nil
+  explicit: 4% increased maximum Life | nil
+  explicit: 4% increased maximum Mana | nil
+  explicit: +1.71% to Critical Strike Chance while affected by Hatred | nil
+  explicit: Effects of Consecrated Ground you create while affected by Zealotry Linger for 2 seconds | nil
+  explicit: Damage Penetrates 15% Cold Resistance while affected by Hatred | nil
+item: 2 | RARE | Dusk Glimmer | Large Cluster Jewel
+  properties: 2d3cbcc8d8386a5eb230ea8596ae126ec82707dd70839f76f8cf275157a657e1 | 82 | nil |  | nil | false
+  enchant: Adds 8 Passive Skills | nil
+  enchant: 2 Added Passive Skills are Jewel Sockets | nil
+  enchant: Added Small Passive Skills grant: 12% increased Cold Damage | nil
+  explicit: Added Small Passive Skills also grant: 5% increased Mana Regeneration Rate | nil
+  explicit: 1 Added Passive Skill is Blanketed Snow | nil
+  explicit: 1 Added Passive Skill is Prismatic Heart | nil
+  explicit: 1 Added Passive Skill is Widespread Destruction | nil
+item: 3 | RARE | Kraken Joy | Cobalt Jewel
+  properties: fd16398b69819790167994dc77e3b69f977be69130d8026b3b02c7239b4a4446 | 83 | nil |  | nil | false
+  implicit: 5% increased Elemental Damage | nil
+  explicit: +11% to Global Critical Strike Multiplier | nil
+  explicit: +14% to Critical Strike Multiplier for Spells | nil
+  explicit: +17% to Critical Strike Multiplier with Cold Skills | nil
+  explicit: 8% increased maximum Energy Shield | nil
+item: 4 | UNIQUE | Energy From Within | Cobalt Jewel
+  properties: 70e1ed44f66615911c6fe0dd1e7c13ef9af4cb1057416a9f2c97e06af979d564 | 84 | nil |  | nil | true
+  implicit: Corrupted Blood cannot be inflicted on you | nil
+  explicit: 6% increased maximum Energy Shield | nil
+  explicit: Increases and Reductions to Life in Radius are Transformed to apply to Energy Shield | nil
+item: 5 | RARE | Chimeric Breath | Cobalt Jewel
+  properties: 674c7bf1100affed697857e93f5d0b79ac6d1aabeb0ecc9181ae76f25a2ea58e | 85 | nil |  | nil | false
+  explicit: +11% to Global Critical Strike Multiplier | nil
+  explicit: +13% to Critical Strike Multiplier for Spells | nil
+  explicit: +18% to Critical Strike Multiplier with Cold Skills | nil
+  explicit: 8% increased maximum Energy Shield | nil
+item: 6 | UNIQUE | Thread of Hope | Crimson Jewel
+  properties: 4a1fe5b365677ccfdefe80eeaae4d200458f9f71f1ed528cd3f8d9ebdcf151f8 | 86 | nil |  | nil | true
+  implicit: Damage Penetrates 1% Elemental Resistances | nil
+  explicit: Only affects Passives in Large Ring | nil
+  explicit: Passives in Radius can be Allocated without being connected to your tree | nil
+  explicit: -11% to all Elemental Resistances | nil
+item: 7 | RARE | Hypnotic Glisten | Medium Cluster Jewel
+  properties: 18ddae58580b5458b52a8e07b972f43592bfd4e9bf5b10c928dd50c67bbfd06f | 83 | nil |  | nil | false
+  enchant: Adds 4 Passive Skills | nil
+  enchant: 1 Added Passive Skill is a Jewel Socket | nil
+  enchant: Added Small Passive Skills grant: 15% increased Critical Strike Chance | nil
+  explicit: Added Small Passive Skills also grant: +3% to Lightning Resistance | nil
+  explicit: Added Small Passive Skills also grant: +5 to Strength | nil
+  explicit: 1 Added Passive Skill is Pressure Points | nil
+  explicit: 1 Added Passive Skill is Quick Getaway | nil
+item: 8 | RARE | Chimeric Spark | Large Cluster Jewel
+  properties: db1f34511e33c0f8a512380923f2f10bfc2b0a590d83755525c2bbcc7af88bf6 | 83 | nil |  | nil | false
+  enchant: Adds 8 Passive Skills | nil
+  enchant: 2 Added Passive Skills are Jewel Sockets | nil
+  enchant: Added Small Passive Skills grant: 12% increased Cold Damage | nil
+  implicit: 3% increased Area of Effect of Aura Skills | nil
+  explicit: Added Small Passive Skills also grant: +3 to Dexterity | nil
+  explicit: 1 Added Passive Skill is Blanketed Snow | nil
+  explicit: 1 Added Passive Skill is Prismatic Heart | nil
+  explicit: 1 Added Passive Skill is Widespread Destruction | nil
+item: 9 | RARE | Eagle Hope | Medium Cluster Jewel
+  properties: 44b55f1694ba9a9bb7c6719105c00f47cc1af341df11e0f936188e2c0969d182 | 81 | nil |  | nil | false
+  enchant: Adds 5 Passive Skills | nil
+  enchant: 1 Added Passive Skill is a Jewel Socket | nil
+  enchant: Added Small Passive Skills grant: 15% increased Critical Strike Chance | nil
+  explicit: Added Small Passive Skills also grant: +5% to Cold Resistance | nil
+  explicit: Added Small Passive Skills also grant: +5 to Intelligence | nil
+  explicit: 1 Added Passive Skill is Pressure Points | nil
+  explicit: 1 Added Passive Skill is Quick Getaway | nil
+item: 10 | RARE | Oblivion Sliver | Cobalt Jewel
+  properties: 64a1323507e4508e9f9009a31cd5edd6f6ea9bd445309f2d28f2efeb7b7bba0f | 83 | nil |  | nil | false
+  explicit: 8% increased maximum Energy Shield | nil
+  explicit: +12% to Global Critical Strike Multiplier | nil
+  explicit: +13% to Critical Strike Multiplier for Spells | nil
+  explicit: +18% to Critical Strike Multiplier with Cold Skills | nil
+item: 11 | RARE | Brood Ornament | Cobalt Jewel
+  properties: 562947158c410aa04616602d94434f3162856e8e125c61ceacc5794d81662ae3 | 78 | nil |  | nil | false
+  explicit: +12% to Global Critical Strike Multiplier | nil
+  explicit: +15% to Critical Strike Multiplier for Spells | nil
+  explicit: +18% to Critical Strike Multiplier with Cold Skills | nil
+  explicit: 8% increased maximum Energy Shield | nil
+item: 12 | RARE | Dusk Cut | Medium Cluster Jewel
+  properties: e8b79cf8b11b6cab2c9a44d1d57cab5175b61d7d01f5a5556d6f09e6df1f1723 | 81 | nil |  | nil | false
+  enchant: Adds 4 Passive Skills | nil
+  enchant: 1 Added Passive Skill is a Jewel Socket | nil
+  enchant: Added Small Passive Skills grant: 3% increased Effect of your Curses | nil
+  explicit: Added Small Passive Skills also grant: +5% to Cold Resistance | nil
+  explicit: Added Small Passive Skills also grant: Regenerate 0.1% of Life per Second | nil
+  explicit: 1 Added Passive Skill is Evil Eye | nil
+  explicit: 1 Added Passive Skill is Wish for Death | nil
+item: 13 | RARE | Eagle Hope | Cobalt Jewel
+  properties: 0409c46e4c9b270990ec666b8b75e985d3983093e7c296ef40a9e7bf9688cf9b | 72 | nil |  | nil | false
+  explicit: +12% to Global Critical Strike Multiplier | nil
+  explicit: +13% to Critical Strike Multiplier for Spells | nil
+  explicit: +18% to Critical Strike Multiplier with Cold Skills | nil
+  explicit: 8% increased maximum Energy Shield | nil
+item: 14 | RARE | Dread Knuckle | Moonstone Ring
+  properties: 346d82b5f01400d23caf59978fbb87a3f3e2adff0e20e32c86409f065bcef5b2 | 83 | nil |  | nil | false
+  implicit: +30 to maximum Energy Shield | nil
+  explicit: Trigger Level 12 Assassin's Mark when you Hit a Rare or Unique Enemy | nil
+  explicit: Adds 20 to 41 Cold Damage to Spells and Attacks | nil
+  explicit: +19% to Global Critical Strike Multiplier | nil
+  explicit: +56 to maximum Energy Shield | nil
+  explicit: 6% chance to Freeze | nil
+  explicit: Adds 12 to 30 Cold Damage against Chilled or Frozen Enemies | nil
+  explicit: 16% increased Cold Damage | nil
+item: 15 | RARE | Behemoth Spur | Two-Toned Boots (Armour/Energy Shield)
+  properties: 8037cba8056b90a2bd2c9982010207a08e4a236ada4bbb7ec19da5a085687098 | 86 | 30 | G-G-B-B | nil | false
+  enchant: 80% chance to Avoid being Stunned if you've Killed Recently | nil
+  implicit: +12% to Fire and Lightning Resistances | nil
+  explicit: +42 to Strength | nil
+  explicit: 9% increased Strength | nil
+  explicit: 35% increased Movement Speed | nil
+  explicit: 19% chance to gain Elusive on Critical Strike | nil
+  explicit: 9% increased Elusive Effect | nil
+  explicit: 18% increased Effect of Tailwind on you | nil
+  explicit: You have Tailwind if you have dealt a Critical Strike Recently | nil
+  explicit: +34 to maximum Energy Shield | nil
+item: 16 | RARE | Honour Veil | Hubris Circlet
+  properties: 93f4283be9c8db994476a3a5bfd9ef60fdf32fcc255f191c622cc1b21a2a666e | 86 | 30 | G-G-B G | nil | false
+  enchant: Zealotry has 15% reduced Mana Reservation | nil
+  explicit: +20% to Global Critical Strike Multiplier | nil
+  explicit: 96% increased Energy Shield | nil
+  explicit: 22% increased Elemental Damage | nil
+  explicit: 7% reduced Mana Reserved | nil
+  explicit: Damage Penetrates 3% of Enemy Elemental Resistances | nil
+  explicit: Nearby Enemies have -9% to Cold Resistance | nil
+  explicit: +45 to maximum Energy Shield | nil
+item: 17 | UNIQUE | Cospri's Malice | Jewelled Foil
+  properties: 0a331d6968381dd99594f5cd6132943b1b1e5e39020397605501603949191678 | 75 | 20 | B-B-B | nil | true
+  enchant: Quality does not increase Physical Damage | nil
+  enchant: Grants 1% increased Elemental Damage per 2% Quality | nil
+  implicit: Skills fire an additional Projectile | nil
+  explicit: Trigger a Socketed Cold Spell on Melee Critical Strike | nil
+  explicit: +257 Intelligence Requirement | nil
+  explicit: No Physical Damage | nil
+  explicit: Adds 94 to 167 Cold Damage | nil
+  explicit: Adds 57 to 101 Cold Damage to Spells | nil
+  explicit: 9% increased Attack Speed | nil
+  explicit: 60% increased Critical Strike Chance against Chilled Enemies | nil
+item: 18 | RARE | Kraken Shackle | Crystal Belt
+  properties: 1fdf3bc5ec92991c311859456844a857333f206c599831e057caee7d05bf2ac0 | 86 | nil |  | nil | false
+  implicit: +96 to maximum Energy Shield | nil
+  explicit: +61 to maximum Energy Shield | nil
+  explicit: 16% increased maximum Energy Shield | nil
+  explicit: +48% to Fire Resistance | nil
+  explicit: +43% to Lightning Resistance | nil
+  explicit: 36% increased Energy Shield from Body Armour | nil
+  explicit: 28% increased Spell Damage during any Flask Effect | nil
+  explicit: 20% increased Cooldown Recovery | nil
+item: 19 | RARE | Mind Spiral | Topaz Ring
+  properties: b6dd3b4d9bcb60886aa7c2c1faf5e3da9fa1b5f4f18ad40ecd673c529ccfeab0 | 85 | nil |  | nil | false
+  implicit: +36% to Lightning Resistance | nil
+  explicit: 25% increased Spell Damage | nil
+  explicit: +45 to maximum Energy Shield | nil
+  explicit: 13% increased maximum Energy Shield | nil
+  explicit: +19% to all Elemental Resistances | nil
+  explicit: +57% to Fire Resistance | nil
+  explicit: +56% to Cold Resistance | nil
+item: 20 | MAGIC | nil | Quicksilver Flask
+  properties: df4a300d384a39f893e08838bbb21f77d2e0308232f32a2be7056171752ecbda | 42 | 20 |  | nil | false
+  explicit: 30% increased Movement Speed during Flask effect | nil
+  explicit: 25% increased effect | nil
+  explicit: 33% reduced Duration | nil
+item: 21 | UNIQUE | Atziri's Promise | Amethyst Flask
+  properties: 82a02cd5ae91c45af9d472f20355e22c148033f4156a9db34d04524441df9cbd | 85 | 0 |  | nil | false
+  explicit: 2% of Chaos Damage Leeched as Life during Flask effect | nil
+  explicit: Gain 20% of Physical Damage as Extra Chaos Damage during effect | nil
+  explicit: Gain 15% of Elemental Damage as Extra Chaos Damage during effect | nil
+item: 22 | MAGIC | nil | Eternal Mana Flask
+  properties: c8691aa616346249cdae9722f0b78f2a70c8c1b1441be40c73b0780ef713b484 | 72 | 26 |  | nil | false
+  explicit: 30% reduced Amount Recovered | nil
+  explicit: Immunity to Freeze and Chill during Flask effect | nil
+  explicit: Removes Freeze and Chill on use | nil
+  explicit: 30% reduced Duration | nil
+  explicit: Flask Effect is not removed at Full Mana | nil
+  explicit: Flask Effect does not Queue | nil
+item: 23 | UNIQUE | Dying Sun | Ruby Flask
+  properties: 2c27fad04da58e0c7faf96884765635ab45ec396bf6ac92ff8b8f94bfeb2b9b8 | 80 | 0 |  | nil | false
+  explicit: 8% reduced Charges used | nil
+  explicit: Skills fire 2 additional Projectiles during Flask Effect | nil
+  explicit: 25% increased Area of Effect during Flask Effect | nil
+item: 24 | UNIQUE | Shavronne's Wrappings | Occultist's Vestment
+  properties: c5663fe63ec58fca7c88c5988623dd3bdceb89c9e8ac624d8227fc9f47d39f67 | 70 | 20 | G-G-G-B-B-B | nil | true
+  implicit: +1 to Level of Socketed Gems | nil
+  implicit: +2 to Level of Socketed Projectile Gems | nil
+  explicit: 134% increased Energy Shield | nil
+  explicit: 10% faster start of Energy Shield Recharge | nil
+  explicit: +36% to Lightning Resistance | nil
+  explicit: Reflects 1 to 250 Lightning Damage to Melee Attackers | nil
+  explicit: Chaos Damage does not bypass Energy Shield | nil
+item: 25 | UNIQUE | Cospri's Malice | Jewelled Foil
+  properties: e022814fd14bf965ffb1abf8305e539c1ab40ab59c4add1ae8927f3a83af8480 | 83 | 0 | B-G-B | nil | true
+  implicit: Skills fire an additional Projectile | nil
+  explicit: Trigger a Socketed Cold Spell on Melee Critical Strike | nil
+  explicit: +257 Intelligence Requirement | nil
+  explicit: No Physical Damage | nil
+  explicit: Adds 91 to 161 Cold Damage | nil
+  explicit: Adds 55 to 106 Cold Damage to Spells | nil
+  explicit: 14% increased Attack Speed | nil
+  explicit: 60% increased Critical Strike Chance against Chilled Enemies | nil
+item: 26 | RARE | Agony Touch | Fingerless Silk Gloves
+  properties: 38caeb692e3b3996b6162db7fc10810a0bf205ad18ce3c413eaabffa986c2440 | 85 | 28 | W-W-W-B | nil | false
+  enchant: Trigger Commandment of Frost on Kill | nil
+  implicit: 16% increased Spell Damage | nil
+  explicit: +588 to Accuracy Rating | nil
+  explicit: +47 to maximum Energy Shield | nil
+  explicit: 96% increased Energy Shield | nil
+  explicit: +48% to Cold Resistance | nil
+  explicit: Unnerve Enemies for 4 seconds on Hit | nil
+  explicit: 50% increased Damage with Hits against Chilled Enemies | nil
+  explicit: 12% increased Attack Speed | nil
+item: 27 | UNIQUE | Bottled Faith | Sulphur Flask
+  properties: 8a2882da1154eaefb6594f530acd5234a62b9093ba09702355432766c2f2e045 | 85 | 20 |  | nil | false
+  implicit: Creates Consecrated Ground on Use | nil
+  explicit: 45% increased Duration | nil
+  explicit: Consecrated Ground created by this Flask has Tripled Radius | nil
+  explicit: +2% to Critical Strike Chance against Enemies on Consecrated Ground during Effect | nil
+  explicit: Consecrated Ground created during Effect applies 10% increased Damage taken to Enemies | nil
+item: 28 | UNIQUE | Badge of the Brotherhood | Turquoise Amulet
+  properties: e6b2caa3bf151e3cbbaffce1c93329c2252d608bb683c24b70cb3be8e7d0e887 | 85 | nil |  | nil | false
+  enchant: Allocates Overcharge | nil
+  implicit: +24 to Dexterity and Intelligence | nil
+  explicit: Your Maximum Frenzy Charges is equal to your Maximum Power Charges | nil
+  explicit: 9% increased Cooldown Recovery Rate of Travel Skills per Frenzy Charge | nil
+  explicit: 10% increased Effect of Elusive on you per Power Charge | nil
+  explicit: 25% chance to lose a Frenzy Charge when you use a Travel Skill | nil
+  explicit: 22% chance to lose a Power Charge when you gain Elusive | nil
+activeItemSet: 1
+itemSet: 1 | Default | false
+  slot: Amulet | 28 | false
+  slot: Belt | 18 | false
+  slot: Body Armour | 24 | false
+  slot: Boots | 15 | false
+  slot: Flask 1 | 22 | true
+  slot: Flask 2 | 23 | true
+  slot: Flask 3 | 21 | true
+  slot: Flask 4 | 27 | true
+  slot: Flask 5 | 20 | true
+  slot: Gloves | 26 | false
+  slot: Helmet | 16 | false
+  slot: Ring 1 | 14 | false
+  slot: Ring 2 | 19 | false
+  slot: Weapon 1 | 17 | false
+  slot: Weapon 2 | 25 | false
+activeSpec: 1
+spec: nil | 3_13 | 2 | 1 | 0
+  nodes: 2311,3452,3537,4011,4036,4367,4849,5296,5823,5926,6250,6538,7112,7960,8001,8012,9261,9355,9408,9797,10763,11018,11597,12143,12146,12783,12888,13170,13885,14674,15117,15228,16848,16954,18865,19501,20528,20546,20987,21033,21301,21984,22535,22618,23659,23690,23950,24050,25411,27536,28012,28754,28859,29712,31364,31703,32176,32710,33310,33864,33989,35283,35851,35894,36678,37671,38662,38995,39841,39861,41263,41635,44184,45035,46092,47306,47484,48778,49605,49651,49978,50029,50338,50459,51923,52502,53213,53421,55247,55571,56158,58244,58427,59370,60090,60440,60592,61320,61419,61834,63447,63795,63799,64583,65568,65570,65574,65575,65578,65872,65874,65882,65888,65890,65893,65894,65898,66576,66579,66585
+  dropped: 
+  jewel: 2311 | 11
+  jewel: 7960 | 8
+  jewel: 9408 | 7
+  jewel: 9797 | 5
+  jewel: 12613 | 10
+  jewel: 13170 | 13
+  jewel: 21984 | 2
+  jewel: 29712 | 12
+  jewel: 33989 | 1
+  jewel: 41263 | 4
+  jewel: 61419 | 6
+  jewel: 61834 | 3
+  jewel: 64583 | 9
