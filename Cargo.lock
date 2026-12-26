@@ -3,5 +3,12 @@
 version = 4
 
 [[package]]
+name = "pob-calc"
+version = "0.1.0"
+dependencies = [
+ "pob-mods",
+]
+
+[[package]]
 name = "pob-mods"
 version = "0.1.0"
