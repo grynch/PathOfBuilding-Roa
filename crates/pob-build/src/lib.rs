@@ -3,7 +3,7 @@
 //! The result holds what the build says. The Lua loader also checks it against the game data: it drops
 //! items with an unknown base and passives that the tree doesn't have, and it updates changed gem ids.
 //! [`Item::base_name`] and [`Gem::find`] do the lookups that need no more than a list of names and ids.
-//! Configuration, notes and calculated stats are not read.
+//! Notes and calculated stats are not read.
 
 mod code;
 mod item;
@@ -58,6 +58,26 @@ pub struct Build {
     pub active_spec: usize,
     /// The passive trees. Empty if the build has none.
     pub specs: Vec<Spec>,
+    /// The active set of choices from the Configuration tab.
+    pub config: Config,
+}
+
+#[derive(Debug, Clone, Default, PartialEq)]
+pub struct Config {
+    /// What the player set, by the name of the option in `src/Modules/ConfigOptions.lua`. The bandit
+    /// and pantheon choices that count are here, and [`Build::bandit`] only holds what was saved.
+    pub inputs: BTreeMap<String, ConfigValue>,
+    /// Values that apply where `inputs` has none.
+    pub placeholders: BTreeMap<String, ConfigValue>,
+    /// The enabled blocks of custom modifiers, with one modifier on each line.
+    pub custom_mods: Vec<String>,
+}
+
+#[derive(Debug, Clone, PartialEq)]
+pub enum ConfigValue {
+    Bool(bool),
+    Number(f64),
+    Text(String),
 }
 
 #[derive(Debug, Clone, PartialEq)]
@@ -147,6 +167,8 @@ pub struct Spec {
     pub secondary_ascend_class_id: u32,
     /// Allocated nodes. Ids from 65536 are nodes of cluster jewels.
     pub nodes: BTreeSet<u32>,
+    /// How the ids of cluster jewel nodes are made. Builds without this number use the older format 1.
+    pub cluster_hash_format: u32,
     /// Selected effect by mastery node.
     pub masteries: BTreeMap<u32, u32>,
     /// Item id by jewel socket node.
@@ -198,6 +220,15 @@ impl Build {
 
         let build = first("Build");
         let choice = |name| string(build, name).unwrap_or_else(|| "None".to_string());
+        let mut config = Config::load(last("Config"));
+        if !root.elements().any(|section| section.name == "Config") {
+            // As in Lua, where loading a Config section replaces the choices saved here
+            for name in ["bandit", "pantheonMajorGod", "pantheonMinorGod"] {
+                config
+                    .inputs
+                    .insert(name.to_string(), ConfigValue::Text(choice(name)));
+            }
+        }
         let (active_skill_set, skill_sets) = load_skills(last("Skills"));
         let (items, active_item_set, item_sets) = load_items(last("Items"));
 
@@ -235,6 +266,7 @@ impl Build {
             item_sets,
             active_spec,
             specs,
+            config,
         })
     }
 }
@@ -417,6 +449,56 @@ fn load_slots(node: &Element) -> BTreeMap<String, Slot> {
         .collect()
 }
 
+impl Config {
+    fn load(section: &Element) -> Config {
+        let sets: Vec<&Element> = section
+            .elements()
+            .filter(|child| child.name == "ConfigSet")
+            .collect();
+        let ids = sets.iter().map(|set| number(set.attr("id")).unwrap_or(1));
+        let active = active_id(section.attr("activeConfigSet"), ids.clone());
+        let set = ids.zip(&sets).find(|(id, _)| *id == active);
+        // Builds from before configuration sets list the choices directly
+        let set = set.map_or(section, |(_, set)| set);
+
+        let mut config = Config::default();
+        for child in set.elements() {
+            if child.name == "CustomModifierBlock" {
+                if child.attr("enabled").is_none_or(|value| value == "true") {
+                    config.custom_mods.extend(child.texts().map(str::to_string));
+                }
+                continue;
+            }
+            let value = number(child.attr("number"))
+                .map(ConfigValue::Number)
+                .or_else(|| string(child, "string").map(ConfigValue::Text))
+                .or_else(|| Some(ConfigValue::Bool(child.attr("boolean")? == "true")));
+            let (Some(name), Some(value)) = (string(child, "name"), value) else {
+                continue;
+            };
+            match child.name.as_str() {
+                "Input" => config.inputs.insert(name, value),
+                // As in Lua, which keeps only numbers as placeholders
+                "Placeholder" if matches!(value, ConfigValue::Text(_)) => {
+                    config.inputs.insert(name, value)
+                }
+                "Placeholder" => config.placeholders.insert(name, value),
+                _ => None,
+            };
+        }
+        // Builds from before blocks hold the custom modifiers as one input
+        if let Some(ConfigValue::Text(text)) = config.inputs.remove("customMods")
+            && config
+                .custom_mods
+                .iter()
+                .all(|block| block.trim().is_empty())
+        {
+            config.custom_mods.push(text);
+        }
+        config
+    }
+}
+
 impl Spec {
     fn load(node: &Element) -> Result<Spec, Error> {
         fn required<T: FromStr>(node: &Element, name: &str) -> Result<T, Error> {
@@ -436,6 +518,8 @@ impl Spec {
             ascend_class_id: 0,
             secondary_ascend_class_id: 0,
             nodes: BTreeSet::new(),
+            cluster_hash_format: number(node.attr("clusterHashFormatVersion"))
+                .unwrap_or(if node.attr("nodes").is_some() { 1 } else { 2 }),
             masteries: BTreeMap::new(),
             jewels: BTreeMap::new(),
             overrides: BTreeMap::new(),
