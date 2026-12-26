@@ -159,6 +159,7 @@ fn total_resist(env: &Env, prefix: &str, elem: &str, elemental: bool) -> (f64, f
         flags: Some(DOT),
         keyword_flags: Some(0),
         slot_name: None,
+        ..Cfg::default()
     };
     let total = |cfg| (player.sum(Base, cfg, &names) * factor).trunc();
     (total(None), total(Some(over_time)))

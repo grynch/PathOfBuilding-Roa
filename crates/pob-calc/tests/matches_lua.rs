@@ -1,11 +1,14 @@
 //! Runs each step from the modifiers that Lua had at that point, and compares
-//! the results with what Lua got. `README.md` in this folder says how the
+//! the results with what Lua got. `saved_builds` starts from the build files
+//! instead. `README.md` in this folder says how the
 //! states in `lua_states` are made.
 
 use std::collections::HashMap;
 use std::fs;
 use std::path::Path;
 
+use pob_build::Build;
+use pob_calc::setup::{GameData, calculate};
 use pob_calc::{Actor, ArmourData, Cfg, Env, armour, attributes, life_mana, resistances};
 use pob_mods::ModType::{Base, Inc};
 use pob_mods::lua::{self, Key, LuaValue, Table};
@@ -120,6 +123,26 @@ fn keys(names: &[&str]) -> Vec<String> {
     names.iter().map(|name| (*name).to_owned()).collect()
 }
 
+/// The results of [`resistances`] and [`armour`].
+fn defence_keys() -> Vec<String> {
+    let mut compared = keys(&["Armour", "Gear:Armour"]);
+    for elem in ["Fire", "Cold", "Lightning", "Chaos"] {
+        compared.extend([
+            format!("{elem}Resist"),
+            format!("{elem}ResistTotal"),
+            format!("{elem}ResistOverCap"),
+            format!("{elem}ResistOver75"),
+            format!("Missing{elem}Resist"),
+            format!("{elem}ResistOverTime"),
+            format!("Totem{elem}Resist"),
+            format!("Totem{elem}ResistTotal"),
+            format!("Totem{elem}ResistOverCap"),
+            format!("MissingTotem{elem}Resist"),
+        ]);
+    }
+    compared
+}
+
 /// The states already hold the attributes and their bonuses, so those are
 /// removed first.
 #[test]
@@ -158,23 +181,72 @@ fn resistances_and_armour() {
         |env| {
             resistances(env);
             armour(env);
-            let mut compared = keys(&["Armour", "Gear:Armour"]);
-            for elem in ["Fire", "Cold", "Lightning", "Chaos"] {
-                compared.extend([
-                    format!("{elem}Resist"),
-                    format!("{elem}ResistTotal"),
-                    format!("{elem}ResistOverCap"),
-                    format!("{elem}ResistOver75"),
-                    format!("Missing{elem}Resist"),
-                    format!("{elem}ResistOverTime"),
-                    format!("Totem{elem}Resist"),
-                    format!("Totem{elem}ResistTotal"),
-                    format!("Totem{elem}ResistOverCap"),
-                    format!("MissingTotem{elem}Resist"),
-                ]);
-            }
-            compared
+            defence_keys()
         },
+    );
+}
+
+/// Starts from the saved build files, so it covers items, passives, configuration and buffs too.
+#[test]
+fn saved_builds() {
+    let root = Path::new(env!("CARGO_MANIFEST_DIR")).join("../..");
+    let data = GameData::load(&root.join("src")).unwrap();
+    let mut wrong = Vec::new();
+    // The extra cases use lines that are not in `ModCache.lua`.
+    let sample_builds = states()
+        .into_iter()
+        .filter(|(name, _)| !name.contains(" - "));
+    for (name, mut state) in sample_builds {
+        let expected = entries(field(&mut state, "expected"), number);
+        let xml = root.join(format!("spec/TestBuilds/3.13/{name}.xml"));
+        let build = Build::from_xml(&fs::read_to_string(xml).unwrap()).unwrap();
+        let env = calculate(&data, &build).unwrap();
+        let mut compared = keys(&["Str", "Dex", "Int", "Life", "Mana"]);
+        compared.extend(defence_keys());
+        for key in compared {
+            let (ours, lua) = (env.player.output.get(&key), expected.get(&key));
+            if ours != lua || ours.is_none() {
+                wrong.push(format!("{name}: {key} is {ours:?}, Lua has {lua:?}"));
+            }
+        }
+        // Modifier lines without a known meaning are fine here, because the results match.
+        let unsupported = env.unsupported.borrow();
+        let rules: Vec<_> = unsupported.difference(&env.unread_lines).collect();
+        if !rules.is_empty() {
+            wrong.push(format!("{name}: reached unsupported {rules:?}"));
+        }
+    }
+    assert!(wrong.is_empty(), "{}", wrong.join("\n"));
+}
+
+/// Loading must not hide what is missing: Determination is not ported and changes the armour.
+#[test]
+fn unported_parts_of_a_build_are_reported() {
+    let root = Path::new(env!("CARGO_MANIFEST_DIR")).join("../..");
+    let data = GameData::load(&root.join("src")).unwrap();
+    let xml = fs::read_to_string(root.join("spec/TestBuilds/3.13/OccVortex.xml")).unwrap();
+    let mut build = Build::from_xml(&xml).unwrap();
+    let gems = build.skill_sets.iter_mut().flat_map(|set| &mut set.groups);
+    let gem = gems
+        .filter(|group| group.enabled)
+        .flat_map(|group| &mut group.gems)
+        .next();
+    let gem = gem.unwrap();
+    gem.name = "Determination".to_owned();
+    gem.enabled = true;
+    build
+        .config
+        .custom_mods
+        .push("Armour is increased by Uncapped Fire Resistance".to_owned());
+    let env = calculate(&data, &build).unwrap();
+    let unsupported = env.unsupported.borrow();
+    assert!(
+        unsupported.contains("skill Determination"),
+        "{unsupported:?}"
+    );
+    assert!(
+        unsupported.contains("Armour is increased by Uncapped Fire Resistance"),
+        "{unsupported:?}"
     );
 }
 
@@ -188,6 +260,7 @@ fn modifier_totals() {
         flags: Some(0x2401_2105),
         keyword_flags: Some(0x0005_0010),
         slot_name: Some("Weapon 1"),
+        actor: None,
     };
     let mut wrong = Vec::new();
     let mut compared = 0;

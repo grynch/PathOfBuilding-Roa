@@ -4,11 +4,13 @@
 //! An [`Env`] holds the player and the enemy. [`View`] totals the modifiers of
 //! one of them. [`attributes`], [`life_mana`], [`resistances`] and [`armour`]
 //! are the calculation steps, run in that order on the player. Each writes its
-//! results to `env.player.output`.
+//! results to `env.player.output`. [`setup::calculate`] runs all of it from a
+//! saved build.
 
 mod defence;
 mod env;
 mod life;
+pub mod setup;
 mod view;
 
 pub use defence::{armour, resistances};

@@ -18,6 +18,8 @@ pub struct Cfg<'a> {
     pub flags: Option<u32>,
     pub keyword_flags: Option<u32>,
     pub slot_name: Option<&'a str>,
+    /// Whom an effect applies to, such as `player`.
+    pub actor: Option<&'a str>,
 }
 
 /// The modifiers of one actor, with access to the other actor.
@@ -147,16 +149,34 @@ impl<'a> View<'a> {
         self.env.unsupported.borrow_mut().insert(what);
     }
 
-    fn condition(self, var: &str, cfg: Option<Cfg>) -> bool {
-        self.actor.mods.conditions.get(var) == Some(&true)
-            || self.flag(cfg, &format!("Condition:{var}"))
+    pub(crate) fn condition(self, var: &str, cfg: Option<Cfg>) -> bool {
+        let name = format!("Condition:{var}");
+        let set = self.actor.mods.conditions.get(var);
+        let met = set == Some(&true) || self.flag(cfg, &name);
+        if !met && set.is_none() {
+            self.check_known(name);
+        }
+        met
+    }
+
+    /// Reports a condition or multiplier that has no value because nothing here works it out.
+    fn check_known(self, name: String) {
+        if let Some(known) = &self.env.known
+            && !known.contains(&name)
+        {
+            self.unsupported(name);
+        }
     }
 
     fn multiplier(self, var: &str, cfg: Option<Cfg>) -> f64 {
         let name = format!("Multiplier:{var}");
         self.override_value(cfg, &name).unwrap_or_else(|| {
-            self.actor.mods.multipliers.get(var).unwrap_or(&0.0)
-                + self.sum(ModType::Base, cfg, &[&name])
+            let set = self.actor.mods.multipliers.get(var);
+            let added = self.sum(ModType::Base, cfg, &[&name]);
+            if set.is_none() && added == 0.0 {
+                self.check_known(name);
+            }
+            set.unwrap_or(&0.0) + added
         })
     }
 
@@ -174,7 +194,7 @@ impl<'a> View<'a> {
             _ => output(stat).unwrap_or_else(|| {
                 // Lua works out block between resistances and armour. Other
                 // absent stats are zero in Lua too.
-                if stat.contains("BlockChance") {
+                if stat.contains("BlockChance") || self.env.known.is_some() {
                     self.unsupported(format!("stat {stat}"));
                 }
                 0.0
@@ -337,11 +357,14 @@ impl<'a> View<'a> {
                 met != t.neg
             }
             Tag::ActorCondition(t) => {
-                // Without a condition name, Lua tests which actor a skill
-                // belongs to. `Cfg` has no such actor, so that never matches.
-                let met = self.or_related(&t.actor).is_some_and(|target| {
-                    names(&t.var, &t.var_list).any(|var| target.condition(var, cfg))
-                });
+                // Without a condition name, Lua compares the actors.
+                let met = if t.var.is_none() && t.var_list.is_empty() {
+                    t.actor.is_some() && t.actor.as_deref() == cfg.and_then(|cfg| cfg.actor)
+                } else {
+                    self.or_related(&t.actor).is_some_and(|target| {
+                        names(&t.var, &t.var_list).any(|var| target.condition(var, cfg))
+                    })
+                };
                 met != t.neg
             }
             Tag::ItemCondition(_) => {

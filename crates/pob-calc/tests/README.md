@@ -5,8 +5,9 @@ before it worked out life (`life`) and defences (`defence`): modifiers, conditio
 earlier results. `expected` holds the results that Lua then got. `matches_lua.rs` runs the Rust steps
 from the same starting point and compares the results.
 
-The states start from modifiers because Rust cannot yet turn a build's items, passive tree, skills,
-buffs and configuration into a modifier list. The tests therefore do not cover that step.
+The test `saved_builds` starts from the build files instead and compares its results with the same
+`expected`, so it covers items, the passive tree, configuration and buffs too. It leaves out the two
+extra cases, because some of their lines are not in `ModCache.lua`.
 
 There is one file for each build in `spec/TestBuilds/3.13`, and two extra cases that add custom
 modifiers for rules that no sample build uses.

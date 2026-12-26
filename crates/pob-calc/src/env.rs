@@ -1,5 +1,5 @@
 use std::cell::RefCell;
-use std::collections::{BTreeSet, HashMap};
+use std::collections::{BTreeSet, HashMap, HashSet};
 
 use pob_mods::{Mod, ModType, Value};
 
@@ -23,6 +23,14 @@ impl ModDb {
 
     pub fn names(&self) -> impl Iterator<Item = &str> {
         self.mods.keys().map(String::as_str)
+    }
+
+    pub(crate) fn iter(&self) -> impl Iterator<Item = &Mod> {
+        self.mods.values().flatten()
+    }
+
+    pub(crate) fn add_all(&mut self, mods: impl IntoIterator<Item = Mod>) {
+        mods.into_iter().for_each(|m| self.add(m));
     }
 
     pub(crate) fn add_number(
@@ -68,6 +76,13 @@ pub struct Env {
     /// Rules that a calculation reached but that are not ported. They count as
     /// not applying, so a result is only reliable while this is empty.
     pub unsupported: RefCell<BTreeSet<String>>,
+    /// The modifier lines of the build that were left out because their meaning is not known. Those
+    /// that can change the results are in `unsupported` too.
+    pub unread_lines: BTreeSet<String>,
+    /// The conditions and multipliers that are off or zero if they have no value, as
+    /// `Condition:X` and `Multiplier:X`. Any other one without a value is unsupported. `None`
+    /// means that every value that matters is there.
+    pub known: Option<HashSet<String>>,
 }
 
 impl Env {
